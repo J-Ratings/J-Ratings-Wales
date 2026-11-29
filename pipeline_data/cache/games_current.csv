@@ -50,11 +50,11 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 2,2026-10-07,Aarush Ram,Tony Williams,w1 tony williams,1420,W1,0,1384,1,0.45,1,1
 3,2026-10-13,Aarush Ram,Jack Mason,w1 jack mason,1476,W1,0,1373,1.37,0.37,1,1
 4,2026-10-18,Aarush Ram,Zirui Xu,e1 zirui xu,1310,E1,0,1355,1.97,0.6,1,1
-5,2026-11-03,Aarush Ram,Pugalnanthy Amirthalingam,w1 pugalnanthy amirthalingam,1310,W1,0,1337,2.57,0.6,1,1
+5,2026-11-03,Aarush Ram,Pugalnanthy Amirthalingam,w1 pugalnanthy amirthalingam,1686,W1,0,1350,2.12,0.15000000000000002,1,1
 1,2026-09-15,Abel Griffiths,Stuart Thomas,w1 stuart thomas,1310,W1,0,1295,0.5,0.5,0,1
 2,2026-09-29,Abel Griffiths,James Vincent,w1 james vincent,1325,W1,0,1281,0.98,0.48,0,1
 3,2026-10-09,Abel Griffiths,Ashviga Pugalnanthy,w1 ashviga pugalnanthy,1310,W1,1,1296,1.48,0.5,1,1
-4,2026-11-17,Abel Griffiths,Erik Elgersma,w1 erik elgersma,1328,W1,0,1281,1.95,0.47000000000000003,1,1
+4,2026-11-17,Abel Griffiths,Erik Elgersma,w1 erik elgersma,1328,W1,0,1281,1.97,0.47000000000000003,1,1
 1,2026-10-28,Adam Barry,Ieuan Bevan-Jones,e1 ieuan bevan-jones,1529,E1,0,1438,0.39,0.39,0,1
 2,2026-11-04,Adam Barry,Andrei Zhuravlev,e1 andrei zhuravlev,1404,E1,1,1451,0.96,0.5700000000000001,1,1
 3,2026-11-11,Adam Barry,Simeon Enoch,e1 simeon enoch,1327,E1,1,1461,1.6300000000000001,0.6699999999999999,2,1
@@ -269,14 +269,16 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 5,2026-10-21,Advik Ram,Jeff Boyce,w1 jeff boyce,1403,W1,1,1412,2.3,0.5,2.5,1
 6,2026-11-10,Advik Ram,Oliver Lake,w1 oliver lake,1310,W1,1,1423,2.9299999999999997,0.63,3.5,1
 7,2026-11-17,Advik Ram,Carl Halpin,w1 carl halpin,1634,W1,1,1447,3.14,0.21000000000000002,4.5,1
+8,2026-11-28,Advik Ram,Yihang Sun,NA,1618,ENG,0.5,1455,3.3699999999999997,0.23,5,2
+9,2026-11-28,Advik Ram,Reidan Minhas,NA,1631,ENG,0,1448,3.58,0.21000000000000002,5,1
 1,2026-04-22,Advik Samiaiya,Rajith Babu,w1 rajith babu,1316,W1,1,1476,0.7,0.7,1,1
 2,2026-04-24,Advik Samiaiya,Jack Davies,w1 jack davies,1310,W1,1,1485,1.41,0.71,2,1
 1,2026-09-07,Advik Samiaiya,Julie Ward,d1 julie ward,1596,D1,0,1475,0.35,0.35,0,1
 2,2026-09-18,Advik Samiaiya,Advik Ram,w1 advik ram,1406,W1,0,1456,0.96,0.61,0,1
 3,2026-10-09,Advik Samiaiya,Stewart Ayers,w1 stewart ayers,1559,W1,1,1474,1.36,0.4,1,1
 4,2026-10-28,Advik Samiaiya,Jeff Boyce,w1 jeff boyce,1403,W1,1,1486,1.98,0.62,2,1
-5,2026-10-30,Advik Samiaiya,Pugalnanthy Amirthalingam,w1 pugalnanthy amirthalingam,1310,W1,0,1464,2.71,0.73,2,1
-6,2026-11-13,Advik Samiaiya,Tony Williams,w1 tony williams,1420,W1,1,1476,3.3,0.59,3,1
+5,2026-10-30,Advik Samiaiya,Pugalnanthy Amirthalingam,w1 pugalnanthy amirthalingam,1686,W1,0,1479,2.22,0.24000000000000002,2,1
+6,2026-11-13,Advik Samiaiya,Tony Williams,w1 tony williams,1420,W1,1,1491,2.8099999999999996,0.59,3,1
 1,2026-01-21,Agata Hall,Marcus Cox,d1 marcus cox,1472,D1,0,1484,0.54,0.54,0,1
 2,2026-03-04,Agata Hall,Margaret Ousley,d1 margaret ousley,1466,D1,1,1497,1.09,0.55,1,1
 1,2026-10-14,Ahmed Hajjaj,Joseph Lake,w1 joseph lake,1479,W1,0,1484,0.53,0.53,0,1
@@ -387,6 +389,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 26,2026-11-09,Alan Chapman,David Perrett,e1 david perrett,1948,E1,0.5,1923,12.739999999999998,0.5,11.5,1
 1,2026-01-21,Alan Keene,Dave Williams,g1 dave williams,1733,G1,1,1883,0.7,0.7,1,1
 2,2026-02-04,Alan Keene,Chris Dixon,g1 chris dixon,1838,G1,0.5,1882,1.26,0.56,1.5,1
+1,2026-11-18,Alan Keene,Mateusz Gibiec,g1 mateusz gibiec,1843,G1,1,1891,0.56,0.56,1,1
 1,2026-02-13,Alan M Llewellyn,Alfie Melia,NA,2125,ENG,0,1679,0.1,0.1,0,1
 2,2026-02-14,Alan M Llewellyn,Komronbek Bakhtiyorov,NA,2010,ENG,0,1675,0.23,0.13,0,1
 3,2026-02-14,Alan M Llewellyn,Derek Simpson,NA,1785,ENG,0,1664,0.59,0.36,0,2
@@ -662,6 +665,12 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 10,2026-10-03,Alex Stephens,Andrei Zhuravlev,e1 andrei zhuravlev,1404,E1,0,1333,2.75,0.37,3.5,2
 11,2026-10-12,Alex Stephens,Mark Emblem,g1 mark emblem,1488,G1,0,1325,3.01,0.26,3.5,1
 12,2026-10-28,Alex Stephens,Bob Stanworth,g1 bob stanworth,1556,G1,0,1319,3.21,0.2,3.5,1
+13,2026-11-20,Alex Stephens,Tony Goodchild,w1 tony goodchild,1537,W1,1,1343,3.42,0.21000000000000002,4.5,1
+14,2026-11-21,Alex Stephens,Bob Hurn,e1 bob hurn,1637,E1,0,1339,3.55,0.13,4.5,1
+15,2026-11-21,Alex Stephens,Chris Thompson,g1 chris thompson,1453,G1,1,1360,3.86,0.31,5.5,2
+16,2026-11-22,Alex Stephens,Bob Wiltshire,g1 bob wiltshire,1552,G1,1,1384,4.06,0.2,6.5,1
+17,2026-11-22,Alex Stephens,Chris Peters,e1 chris peters,1700,E1,0.5,1396,4.159999999999999,0.1,7,2
+18,2026-11-25,Alex Stephens,Gareth Holyfield,g1 gareth holyfield,1423,G1,1,1415,4.5,0.33999999999999997,8,1
 1,2026-10-10,Alexander Lomas,Corey Workman,NA,1,W1,0,1370,1,1,0,1
 2,2026-10-18,Alexander Lomas,Angel Srivastava,e1 angel srivastava,1501,E1,0,1359,1.36,0.36,0,1
 1,2026-03-03,Alexis Harakis,William Hewitt,w1 william hewitt,1993,W1,1,2265,0.83,0.83,1,1
@@ -830,6 +839,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 6,2026-09-16,Andrew Balfe,Ben Richards,g1 ben richards,1615,G1,0,1585,2.8299999999999996,0.54,1,1
 7,2026-09-30,Andrew Balfe,Stuart Imm,g1 stuart imm,1501,G1,0.5,1580,3.52,0.69,1.5,1
 8,2026-10-28,Andrew Balfe,Reuben Thomas-Davis,g1 reuben thomas-davis,1620,G1,0,1564,4.05,0.53,1.5,1
+9,2026-11-25,Andrew Balfe,Steve Horrell,g1 steve horrell,1719,G1,0,1552,4.44,0.39,1.5,1
 1,2026-01-27,Andrew Burton,Leon Shum,d1 leon shum,1310,D1,1,1325,0.5,0.5,1,1
 2,2026-03-03,Andrew Burton,Jozef Othen,d1 jozef othen,1310,D1,0.5,1325,1,0.5,1.5,1
 1,2026-08-27,Andrew Burton,Mohamed Amine Libraymi,NA,1624,FIDE,0,1320,0.15000000000000002,0.15000000000000002,0,1
@@ -949,6 +959,10 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 45,2026-11-14,Andrew Di-Vetta,John M Potter,NA,2202,ENG,0,1781,18.72,0.11,16,2
 42,2026-11-15,Andrew Di-Vetta,Tim Kett,e1 tim kett,2210,E1,0,1765,18.02,0.1,14.5,2
 46,2026-11-15,Andrew Di-Vetta,Steve Smith,w1 steve smith,1946,W1,1,1794,19.07,0.35,17,1
+47,2026-11-21,Andrew Di-Vetta,Moss McCarthy,w1 moss mccarthy,2053,W1,0.5,1799,19.29,0.22,17.5,1
+48,2026-11-21,Andrew Di-Vetta,Tim Kett,e1 tim kett,2210,E1,0,1797,19.39,0.1,17.5,2
+49,2026-11-22,Andrew Di-Vetta,Duncan Williams,w1 duncan williams,1895,W1,1,1809,19.8,0.41000000000000003,18.5,1
+50,2026-11-22,Andrew Di-Vetta,Jake Hurley,e1 jake hurley,1962,E1,0,1803,20.12,0.32,18.5,2
 1,2026-01-07,Andrew Gibbons,Andrew Smith,w1 andrew smith,1902,W1,0.5,2008,0.65,0.65,0.5,1
 2,2026-01-14,Andrew Gibbons,Matthew Billington,w1 matthew billington,1774,W1,0.5,2002,1.45,0.8,1,1
 3,2026-01-21,Andrew Gibbons,Peter Bevan,w1 peter bevan,1886,W1,0.5,1999,2.12,0.67,1.5,1
@@ -1157,7 +1171,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 3,2026-09-22,Angel Bithell,Virat Nagari,w1 virat nagari,1345,W1,0,1352,1.71,0.54,1,1
 4,2026-10-09,Angel Bithell,Paul O'Gara,w1 paul o'gara,1310,W1,1,1364,2.3,0.59,2,1
 5,2026-10-22,Angel Bithell,Dafydd Davies,w1 dafydd davies,1310,W1,0,1346,2.8899999999999997,0.59,2,1
-6,2026-11-13,Angel Bithell,Matteo Bonifacio,w1 matteo bonifacio,1310,W1,1,1359,3.48,0.59,3,1
+6,2026-11-13,Angel Bithell,Matteo Bonifacio,w1 matteo bonifacio,1310,W1,1,1371,3.07,0.59,3,1
 1,2026-01-06,Angel Srivastava,Archie Jones,e1 archie jones,1626,E1,0,1360,0.18,0.18,0,1
 2,2026-01-13,Angel Srivastava,Richard Larg,e1 richard larg,1569,E1,1,1382,0.42,0.24,1,1
 3,2026-01-20,Angel Srivastava,Jai Hrithvik Adithya Are,e1 jai hrithvik adithya are,1710,E1,0,1379,0.54,0.12,1,1
@@ -1254,6 +1268,10 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 10,2026-10-12,Anievv Pirashanth,Bob Hurn,e1 bob hurn,1637,E1,0,1554,5.02,0.31,7,1
 11,2026-10-20,Anievv Pirashanth,Csege Hanczar,e1 csege hanczar,1606,E1,0,1544,5.37,0.35,7,1
 12,2026-11-03,Anievv Pirashanth,Samarth Chawla,e1 samarth chawla,1630,E1,0,1534,5.68,0.31,7,1
+13,2026-11-20,Anievv Pirashanth,Pugalnanthy Amirthalingam,w1 pugalnanthy amirthalingam,1686,W1,0,1527,5.930000000000001,0.25,7,1
+14,2026-11-21,Anievv Pirashanth,Wayne Edwards,d1 wayne edwards,1395,D1,1,1537,6.57,0.64,8,1
+15,2026-11-22,Anievv Pirashanth,Serdar Gurdas,w1 serdar gurdas,1468,W1,0.5,1536,7.109999999999999,0.54,8.5,1
+16,2026-11-22,Anievv Pirashanth,Bob Wiltshire,g1 bob wiltshire,1552,G1,0,1524,7.53,0.42000000000000004,8.5,2
 1,2026-04-18,Anjani Shangalla,Clara Deng,e1 clara deng,1436,E1,0,1300,0.33,0.33,0,1
 2,2026-04-18,Anjani Shangalla,Saksham Chawla,e1 saksham chawla,1310,E1,0,1285,0.83,0.5,0,2
 3,2026-04-18,Anjani Shangalla,Zirui Xu,e1 zirui xu,1319,E1,0,1271,1.32,0.49,0,3
@@ -1541,8 +1559,8 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 2,2026-09-18,Ashviga Pugalnanthy,Paul O'Gara,w1 paul o'gara,1310,W1,1,1310,1,0.5,1,1
 3,2026-10-09,Ashviga Pugalnanthy,Abel Griffiths,w1 abel griffiths,1310,W1,0,1295,1.5,0.5,1,1
 4,2026-10-27,Ashviga Pugalnanthy,Dafydd Davies,w1 dafydd davies,1310,W1,0,1280,2,0.5,1,1
-5,2026-10-30,Ashviga Pugalnanthy,John Giannini,w1 john giannini,1310,W1,0,1265,2.5,0.5,1,1
-6,2026-11-03,Ashviga Pugalnanthy,Felix Grove,w1 felix grove,1310,W1,0,1250,3,0.5,1,1
+5,2026-10-30,Ashviga Pugalnanthy,John Giannini,w1 john giannini,1310,W1,0,1276,2.13,0.5,1,1
+6,2026-11-03,Ashviga Pugalnanthy,Felix Grove,w1 felix grove,1310,W1,0,1261,2.63,0.5,1,1
 1,2026-01-06,Atharva Bhat,Eli Williams,e1 eli williams,1310,E1,0,1295,0.5,0.5,0,1
 2,2026-01-20,Atharva Bhat,Llywelyn Gruffydd,e1 llywelyn gruffydd,1325,E1,0,1281,0.98,0.48,0,1
 3,2026-02-03,Atharva Bhat,Alex Rees,e1 alex rees,1320,E1,0,1266,1.47,0.49,0,1
@@ -1694,6 +1712,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 10,2026-11-23,Ben Trigg,Martin Ilett,e1 martin ilett,1568,E1,1,1546,4.609999999999999,0.37,7,1
 1,2026-01-14,Ben Tucker,Micah Matheson,g1 micah matheson,1359,G1,0,1545,0.77,0.77,0,1
 2,2026-01-28,Ben Tucker,Chris Morgan,g1 chris morgan,1766,G1,0,1538,1.01,0.24,0,1
+1,2026-11-25,Ben Tucker,Paul Scott,g1 paul scott,1716,G1,0,1530,0.26,0.26,0,1
 1,2026-01-13,Bence Szakmany,Andrii Boiechko,NA,1896,ENG,0,2024,0.69,0.69,0,1
 2,2026-02-14,Bence Szakmany,Matt Gillings,NA,2037,ENG,0,2014,1.19,0.5,0,1
 3,2026-02-15,Bence Szakmany,Tara Tamilselvan,NA,1904,ENG,0.5,2010,1.87,0.68,0.5,1
@@ -1822,6 +1841,11 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 38,2026-11-09,Bob Hurn,Russell Dodington,e1 russell dodington,1813,E1,0.5,1635,14.04,0.27,14,1
 39,2026-11-16,Bob Hurn,Rhys Davies,e1 rhys davies,1401,E1,1,1641,14.84,0.8,15,1
 40,2026-11-17,Bob Hurn,Kam Choo Yin,e1 kam choo yin,1635,E1,0,1626,15.34,0.5,15,1
+42,2026-11-20,Bob Hurn,Claire Gorman,w1 claire gorman,1442,W1,1,1616,16.64,0.75,16,1
+43,2026-11-21,Bob Hurn,Alex Stephens,g1 alex stephens,1310,G1,1,1620,17.51,0.8700000000000001,17,1
+44,2026-11-21,Bob Hurn,Jonathan Edwards,e1 jonathan edwards,1441,E1,0.5,1613,18.27,0.76,17.5,2
+45,2026-11-22,Bob Hurn,Vlad Pintea,w1 vlad pintea,1693,W1,0.5,1615,18.69,0.42000000000000004,18,1
+46,2026-11-22,Bob Hurn,Mark Cooke,e1 mark cooke,1601,E1,0,1599,19.24,0.55,18,2
 41,2026-11-23,Bob Hurn,Mark Cooke,e1 mark cooke,1601,E1,0,1609,15.89,0.55,15,1
 1,2026-04-01,Bob Moore,Blake Stone,w1 blake stone,1828,W1,0,1918,0.64,0.64,0,1
 2,2026-05-19,Bob Moore,Riley Fitzpatrick,w1 riley fitzpatrick,1404,W1,1,1920,1.54,0.9,1,1
@@ -1843,6 +1867,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 2,2026-10-14,Bob Stanworth,Bjorn Oliver,g1 bjorn oliver,1582,G1,0,1559,0.91,0.46,1,1
 3,2026-10-28,Bob Stanworth,Alex Stephens,g1 alex stephens,1310,G1,1,1565,1.71,0.8,2,1
 4,2026-11-11,Bob Stanworth,Stuart Imm,g1 stuart imm,1501,G1,1,1577,2.29,0.58,3,1
+5,2026-11-24,Bob Stanworth,Theo Edwards,g1 theo edwards,1402,G1,1,1586,3,0.71,4,1
 1,2026-01-12,Bob Wiltshire,Daniel Smith,g1 daniel smith,1310,G1,1,1551,0.79,0.79,1,1
 2,2026-01-24,Bob Wiltshire,Samuele Scarpignato,e1 samuele scarpignato,1727,E1,1,1573,1.05,0.26,2,1
 3,2026-01-24,Bob Wiltshire,Mikhail Saparovich,g1 mikhail saparovich,1403,G1,0,1553,1.74,0.69,2,2
@@ -1866,7 +1891,11 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 7,2026-08-23,Bob Wiltshire,Chris Tremayne,NA,1629,ENG,0.5,1571,3.3499999999999996,0.39,4,2
 8,2026-09-14,Bob Wiltshire,George Siddall,g1 george siddall,1350,G1,1,1578,4.109999999999999,0.76,5,1
 9,2026-09-28,Bob Wiltshire,Jim Sadler,g1 jim sadler,1474,G1,1,1590,4.72,0.61,6,1
-10,2026-11-09,Bob Wiltshire,Charlie Smith,g1 charlie smith,1464,G1,1,1601,5.34,0.62,7,1
+11,2026-11-09,Bob Wiltshire,Charlie Smith,g1 charlie smith,1464,G1,1,1589,5.74,0.62,7,1
+13,2026-11-21,Bob Wiltshire,Serdar Gurdas,w1 serdar gurdas,1468,W1,1,1577,7.159999999999999,0.62,8,1
+14,2026-11-21,Bob Wiltshire,Chris Peters,e1 chris peters,1700,E1,0.5,1583,7.46,0.3,8.5,2
+12,2026-11-22,Bob Wiltshire,Alex Stephens,g1 alex stephens,1310,G1,0,1565,6.54,0.8,7,1
+15,2026-11-22,Bob Wiltshire,Anievv Pirashanth,e1 anievv pirashanth,1495,E1,1,1595,8.04,0.58,9.5,2
 1,2026-09-29,Bradley Evans,Jack Poole,d1 jack poole,1390,D1,0,1577,0.77,0.77,0,1
 2,2026-10-13,Bradley Evans,Huw Jones,w1 huw jones,1767,W1,0,1569,1.05,0.28,0,1
 3,2026-10-22,Bradley Evans,Mike Richards,w1 mike richards,1522,W1,1,1580,1.66,0.61,1,1
@@ -1948,7 +1977,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 4,2026-10-13,Carl Halpin,Steve Smith,w1 steve smith,1946,W1,0,1629,1.16,0.14,1,1
 5,2026-10-19,Carl Halpin,Ewan Ferguson,d1 ewan ferguson,1839,D1,0,1622,1.4,0.24,1,1
 6,2026-10-20,Carl Halpin,Julien Potier,w1 julien potier,1653,W1,1,1638,1.87,0.47,2,1
-7,2026-10-27,Carl Halpin,Mark Wilson,w1 mark wilson,1698,W1,0.5,1641,2.2800000000000002,0.41000000000000003,2.5,1
+7,2026-10-27,Carl Halpin,Mark Wilson,w1 mark wilson,1698,W1,0.5,1641,2.28,0.41,2.5,1
 8,2026-11-03,Carl Halpin,Jonathan Baker,w1 jonathan baker,1552,W1,1,1652,2.9,0.62,3.5,1
 9,2026-11-05,Carl Halpin,Mike Richards,w1 mike richards,1522,W1,1,1663,3.56,0.6599999999999999,4.5,1
 10,2026-11-10,Carl Halpin,Gareth Harper,w1 gareth harper,1640,W1,0.5,1663,4.05,0.49,5,1
@@ -2134,6 +2163,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 6,2026-10-04,Chris Dixon,Kevin Thomas,g1 kevin thomas,1858,G1,0,1832,3.25,0.47,3,2
 8,2026-10-21,Chris Dixon,William Phillips,g1 william phillips,1822,G1,0,1820,4.33,0.52,3.5,1
 9,2026-11-04,Chris Dixon,Paul Mills,g1 paul mills,1644,G1,1,1825,5.08,0.75,4.5,1
+10,2026-11-18,Chris Dixon,Dave Williams,g1 dave williams,1845,G1,0.5,1826,5.57,0.49,5,1
 1,2026-01-14,Chris Fox,Jai Hrithvik Adithya Are,e1 jai hrithvik adithya are,1710,E1,0,1507,0.24,0.24,0,1
 2,2026-02-03,Chris Fox,Simon Blackmore,e1 simon blackmore,1782,E1,0.5,1516,0.42,0.18,0.5,1
 3,2026-02-15,Chris Fox,Jai Hrithvik Adithya Are,e1 jai hrithvik adithya are,1710,E1,0,1509,0.66,0.24,0.5,1
@@ -2159,6 +2189,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 5,2026-04-08,Chris Morgan,Lyn Holland,g1 lyn holland,1464,G1,0,1718,3.6,0.85,2,1
 1,2026-09-09,Chris Morgan,Owain Davies,g1 owain davies,1893,G1,0,1710,0.27,0.27,0,1
 2,2026-09-16,Chris Morgan,Steve Horrell,g1 steve horrell,1719,G1,0,1695,0.77,0.5,0,1
+3,2026-11-24,Chris Morgan,John A Williams,g1 john a williams,1693,G1,1,1709,1.31,0.54,1,1
 1,2026-01-21,Chris Morton,Elijah Daniel,g1 elijah daniel,1509,G1,0,1438,0.42,0.42,0,1
 2,2026-03-16,Chris Morton,Gideon Way,g1 gideon way,1379,G1,0.5,1435,1.02,0.6,0.5,1
 1,2026-01-28,Chris Perry,James Richards,g1 james richards,1547,G1,0,1380,0.29,0.29,0,1
@@ -2212,6 +2243,11 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 11,2026-10-05,Chris Peters,Gwynfor Rees,e1 gwynfor rees,2011,E1,0,1740,5.18,0.14,6.5,1
 12,2026-10-20,Chris Peters,John McGregor,e1 john mcgregor,1867,E1,0,1731,5.46,0.28,6.5,1
 13,2026-10-27,Chris Peters,Yimo Liu,e1 yimo liu,1472,E1,1,1738,6.25,0.7899999999999999,7.5,1
+16,2026-11-20,Chris Peters,Samuel Lee,w1 samuel lee,1764,W1,0.5,1739,7.71,0.41000000000000003,9,1
+17,2026-11-21,Chris Peters,Chris Thompson,g1 chris thompson,1453,G1,1,1745,8.52,0.81,10,1
+18,2026-11-21,Chris Peters,Bob Wiltshire,g1 bob wiltshire,1552,G1,0.5,1739,9.219999999999999,0.7,10.5,2
+19,2026-11-22,Chris Peters,Spencer Ripley,w1 spencer ripley,1435,W1,1,1744,10.04,0.8200000000000001,11.5,1
+20,2026-11-22,Chris Peters,Alex Stephens,g1 alex stephens,1310,G1,0.5,1732,10.94,0.9,12,2
 14,2026-11-23,Chris Peters,Logan Cox,e1 logan cox,1600,E1,0,1718,6.89,0.64,7.5,1
 15,2026-11-24,Chris Peters,Emyr Roberts,e1 emyr roberts,1762,E1,1,1736,7.3,0.41000000000000003,8.5,1
 1,2026-01-10,Chris Thompson,Mike Stannard,g1 mike stannard,1479,G1,1,1481,0.48,0.48,1,1
@@ -2249,6 +2285,10 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 4,2026-08-23,Chris Thompson,Carl Johnson,NA,1325,EST,1,1450,2.11,0.6799999999999999,2,1
 5,2026-08-23,Chris Thompson,Teilo Gruffydd,e1 teilo gruffydd,1399,E1,0.5,1447,2.69,0.58,2.5,2
 6,2026-09-30,Chris Thompson,Alex Stephens,g1 alex stephens,1310,G1,0.5,1442,3.38,0.69,3,1
+7,2026-11-21,Chris Thompson,Alex Stephens,g1 alex stephens,1310,G1,0,1421,4.07,0.69,3,2
+8,2026-11-21,Chris Thompson,Chris Peters,e1 chris peters,1700,E1,0,1415,4.26,0.19,3,1
+9,2026-11-22,Chris Thompson,John Ward,w1 john ward,1382,W1,0,1397,4.859999999999999,0.6,3,1
+10,2026-11-22,Chris Thompson,Md Rahim Uddin Raju,NA,1400,FIDE,1,1410,5.44,0.58,4,2
 1,2026-02-18,Chris Wescomb,Shion Rowlands,n1 shion rowlands,1860,N1,0,1869,0.53,0.53,0,1
 2,2026-02-27,Chris Wescomb,Alan Walton,NA,2092,ENG,0.5,1875,0.76,0.23,0.5,1
 3,2026-02-28,Chris Wescomb,Roy Ellames,n1 roy ellames,2106,N1,1,1891,0.97,0.21,1.5,1
@@ -2302,6 +2342,10 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 23,2026-10-20,Chris White,Archie Jones,e1 archie jones,1805,E1,0.5,1763,7.859999999999999,0.35,10,1
 24,2026-10-27,Chris White,Archie Jones,e1 archie jones,1805,E1,0.5,1767,8.209999999999999,0.35,10.5,1
 25,2026-11-04,Chris White,Bill Harle,e1 bill harle,1808,E1,1,1787,8.56,0.35,11.5,1
+28,2026-11-21,Chris White,Sam Jukes,e1 sam jukes,2043,E1,0,1753,10.17,0.12000000000000001,12,1
+29,2026-11-21,Chris White,Dave Turner,g1 dave turner,1926,G1,0,1747,10.38,0.21000000000000002,12,2
+30,2026-11-22,Chris White,Carl Halpin,w1 carl halpin,1634,W1,1,1759,10.97,0.59,13,1
+31,2026-11-22,Chris White,Moss McCarthy,w1 moss mccarthy,2053,W1,0.5,1771,11.09,0.12000000000000001,13.5,2
 26,2026-11-23,Chris White,Rishi Choudhuri,w1 rishi choudhuri,1602,W1,0.5,1783,9.2,0.64,12,1
 27,2026-11-24,Chris White,Teilo Gruffydd,e1 teilo gruffydd,1399,E1,0,1757,10.05,0.8500000000000001,12,1
 1,2026-04-21,Christopher Kitely,Nithvek Siddu,e1 nithvek siddu,1310,E1,1,1325,0.5,0.5,1,1
@@ -2332,7 +2376,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 7,2026-11-10,Claire Gorman,Janet Evans,w1 janet evans,1310,W1,1,1432,3.84,0.6799999999999999,3.5,1
 8,2026-11-20,Claire Gorman,Bob Hurn,e1 bob hurn,1637,E1,0,1425,4.09,0.25,3.5,1
 9,2026-11-21,Claire Gorman,John Ward,w1 john ward,1382,W1,1,1437,4.68,0.59,4.5,1
-10,2026-11-24,Claire Gorman,Serdar Gurdas,w1 serdar gurdas,1400,W1,0,1420,5.24,0.56,4.5,1
+10,2026-11-24,Claire Gorman,Serdar Gurdas,w1 serdar gurdas,1468,W1,0,1423,5.14,0.46,4.5,1
 1,2026-01-06,Clara Deng,Anievv Pirashanth,e1 anievv pirashanth,1429,E1,1,1451,0.51,0.51,1,1
 2,2026-01-13,Clara Deng,Teilo Gruffydd,e1 teilo gruffydd,1379,E1,1,1463,1.09,0.58,2,1
 3,2026-01-20,Clara Deng,Aya Jamil,e1 aya jamil,1317,E1,1,1473,1.75,0.66,3,1
@@ -2530,6 +2574,8 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 10,2026-11-05,Cynan Jones,Glyn Hill,w1 glyn hill,1574,W1,0.5,1569,5,0.49,5,1
 11,2026-11-11,Cynan Jones,Ralph Cook,w1 ralph cook,1610,W1,1,1586,5.44,0.44,6,1
 12,2026-11-19,Cynan Jones,Peter Evans,d1 peter evans,1598,D1,1,1602,5.9,0.46,7,1
+13,2026-11-28,Cynan Jones,Leon Kesiak,NA,1715,ENG,0,1593,6.2,0.3,7,2
+14,2026-11-28,Cynan Jones,Miheli Gunarathne,NA,1704,ENG,0,1584,6.51,0.31,7,1
 1,2026-01-07,Daarshik Haldar,Paul Stonhold,d1 paul stonhold,1500,D1,0,1335,0.29,0.29,0,1
 2,2026-01-27,Daarshik Haldar,Harry Harling,d1 harry harling,1374,D1,1,1352,0.75,0.46,1,1
 3,2026-01-28,Daarshik Haldar,Marcus Cox,d1 marcus cox,1472,D1,0.5,1357,1.07,0.32,1.5,1
@@ -2551,10 +2597,10 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 2,2026-09-29,Dafydd Davies,Matthew Jones,w1 matthew jones,1310,W1,1,1319,0.69,0.5,1,1
 3,2026-10-22,Dafydd Davies,Angel Bithell,w1 angel bithell,1373,W1,1,1337,1.1,0.41,2,1
 4,2026-10-27,Dafydd Davies,Ashviga Pugalnanthy,w1 ashviga pugalnanthy,1310,W1,1,1352,1.6,0.5,3,1
-5,2026-11-03,Dafydd Davies,Torrigan Chapman,w1 torrigan chapman,1310,W1,1,1367,2.1,0.5,4,1
-6,2026-11-17,Dafydd Davies,Peter Ellis,w1 peter ellis,1490,W1,1,1389,2.36,0.26,5,1
-7,2026-11-18,Dafydd Davies,Elijah Wilshire,w1 elijah wilshire,1310,W1,1,1404,2.86,0.5,6,1
-8,2026-11-24,Dafydd Davies,Jack Mason,w1 jack mason,1476,W1,1,1426,3.14,0.28,7,1
+5,2026-11-03,Dafydd Davies,Torrigan Chapman,w1 torrigan chapman,1310,W1,1,1638,4.04,0.8700000000000001,4,1
+6,2026-11-17,Dafydd Davies,Peter Ellis,w1 peter ellis,1490,W1,1,1647,4.74,0.7,5,1
+7,2026-11-18,Dafydd Davies,Elijah Wilshire,w1 elijah wilshire,1310,W1,1,1651,5.609999999999999,0.8700000000000001,6,1
+8,2026-11-24,Dafydd Davies,Jack Mason,w1 jack mason,1476,W1,1,1659,6.33,0.72,7,1
 1,2026-01-06,Dafydd Roberts,Barrie Wells,n1 barrie wells,1710,N1,1,1514,0.22,0.22,1,1
 2,2026-01-28,Dafydd Roberts,Peter Coutts,n1 peter coutts,1683,N1,0,1507,0.47,0.25,1,1
 3,2026-03-17,Dafydd Roberts,Paul Maddock,n1 paul maddock,1650,N1,1,1528,0.76,0.29,2,1
@@ -2780,6 +2826,10 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 8,2026-10-03,Danylo Shevchenko,Joseph Browse,e1 joseph browse,1842,E1,0,1812,3.05,0.46,3,2
 9,2026-10-04,Danylo Shevchenko,Joshua McKenna,e1 joshua mckenna,1896,E1,0,1804,3.4299999999999997,0.38,3,1
 10,2026-10-04,Danylo Shevchenko,Andrei Zhuravlev,e1 andrei zhuravlev,1404,E1,1,1806,4.33,0.9,4,2
+13,2026-11-20,Danylo Shevchenko,Alan Young,w1 alan young,2021,W1,0,1811,6.119999999999999,0.23,6,1
+14,2026-11-21,Danylo Shevchenko,Lucas Zheng,e1 lucas zheng,1714,E1,0.5,1808,6.76,0.64,6.5,1
+15,2026-11-22,Danylo Shevchenko,Ben Brewer,d1 ben brewer,1937,D1,0,1801,7.09,0.32999999999999996,6.5,1
+16,2026-11-22,Danylo Shevchenko,Carl Halpin,w1 carl halpin,1634,W1,1,1807,7.83,0.74,7.5,2
 1,2026-01-28,Darson Beeston,Vianney Foglizzo,w1 vianney foglizzo,1574,W1,1,1748,0.72,0.72,1,1
 2,2026-05-19,Darson Beeston,Virat Nagari,w1 virat nagari,1310,W1,1,1751,1.62,0.9,2,1
 3,2026-05-27,Darson Beeston,William Hewitt,w1 william hewitt,1993,W1,0,1746,1.81,0.19,2,1
@@ -2894,6 +2944,10 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 6,2026-10-06,Dave Turner,Lucas James,g1 lucas james,1800,G1,1,1950,2.78,0.6699999999999999,4,1
 7,2026-11-01,Dave Turner,Jonathan Thomas,w1 jonathan thomas,1924,W1,0.5,1950,3.2800000000000002,0.5,4.5,1
 8,2026-11-03,Dave Turner,Lee Davis,g1 lee davis,1917,G1,0.5,1950,3.79,0.51,5,1
+9,2026-11-18,Dave Turner,David Vaughan,g1 david vaughan,1953,G1,0.5,1951,4.25,0.46,5.5,1
+10,2026-11-21,Dave Turner,Sven Zeidler,n1 sven zeidler,2236,N1,0,1948,4.39,0.14,5.5,1
+11,2026-11-21,Dave Turner,Chris White,e1 chris white,1699,E1,1,1952,5.18,0.7899999999999999,6.5,2
+12,2026-11-22,Dave Turner,Alan Young,w1 alan young,2021,W1,0,1945,5.55,0.37,6.5,1
 1,2026-01-07,Dave Williams,Richard Batey,g1 richard batey,1887,G1,1,1754,0.29,0.29,1,1
 2,2026-01-10,Dave Williams,Dave Tomlin,NA,1644,ENG,1,1765,0.92,0.63,2,1
 3,2026-01-10,Dave Williams,Oleksii Novakov,NA,1809,ENG,0.5,1769,1.31,0.39,2.5,2
@@ -2938,6 +2992,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 12,2026-10-21,Dave Williams,Elijah Daniel,g1 elijah daniel,1527,G1,1,1779,8.8,0.8600000000000001,5.5,1
 15,2026-11-03,Dave Williams,Richard Miles,g1 richard miles,1964,G1,0.5,1792,10.68,0.33999999999999997,8,1
 16,2026-11-04,Dave Williams,Julian Bartram,NA,1323,ENG,1,1794,11.58,0.9,9,1
+17,2026-11-18,Dave Williams,Chris Dixon,g1 chris dixon,1837,G1,0.5,1793,12.09,0.51,9.5,1
 1,2026-01-14,David Belochkin,Andrei Zhuravlev,e1 andrei zhuravlev,1638,E1,1,1579,0.39,0.39,1,1
 2,2026-01-23,David Belochkin,Jack Bull,g1 jack bull,1713,G1,0,1570,0.68,0.29,1,1
 3,2026-01-24,David Belochkin,Samuele Scarpignato,e1 samuele scarpignato,1727,E1,0.5,1577,0.96,0.28,1.5,1
@@ -3030,6 +3085,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 1,2026-09-09,David Llewellyn,William Phillips,g1 william phillips,1822,G1,0.5,1943,0.6699999999999999,0.6699999999999999,0.5,1
 2,2026-10-21,David Llewellyn,David Vaughan,g1 david vaughan,1953,G1,0.5,1943,1.16,0.49,1,1
 3,2026-11-03,David Llewellyn,Steve Williams (Cwm),g1 steve williams (cwm),1854,G1,1,1950,1.79,0.63,2,1
+4,2026-11-18,David Llewellyn,Yoganand Kumar Kunche,g1 yoganand kumar kunche,2142,G1,0.5,1955,2.03,0.24000000000000002,2.5,1
 1,2026-02-04,David Lloyd,George Thompson,g1 george thompson,1310,G1,1,1334,0.51,0.51,1,1
 2,2026-02-18,David Lloyd,Howard Keane,g1 howard keane,1310,G1,1,1348,1.02,0.51,2,1
 1,2026-08-21,David Lloyd,Elijah Daniel,g1 elijah daniel,1527,G1,0,1340,0.26,0.26,0,1
@@ -3149,6 +3205,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 2,2026-10-21,David Vaughan,David Llewellyn,g1 david llewellyn,1946,G1,0.5,1957,1.31,0.51,1.5,1
 3,2026-10-27,David Vaughan,Gavin Jones,e1 gavin jones,1809,E1,1,1963,2.01,0.7,2.5,1
 5,2026-11-04,David Vaughan,William Phillips,g1 william phillips,1822,G1,0.5,1967,3.32,0.6799999999999999,4,1
+6,2026-11-18,David Vaughan,Dave Turner,g1 dave turner,1926,G1,0.5,1966,3.86,0.54,4.5,1
 1,2026-02-17,Davide Gonzalez,Seb Hoccom,e1 seb hoccom,1571,E1,1,1860,0.84,0.84,1,1
 2,2026-02-25,Davide Gonzalez,Govind Anandkumar,e1 govind anandkumar,1846,E1,0.5,1860,1.36,0.52,1.5,1
 3,2026-04-20,Davide Gonzalez,Dave Parsons,e1 dave parsons,1791,E1,0.5,1858,1.95,0.59,2,1
@@ -3378,8 +3435,8 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 6,2026-10-21,Dylan Greenway,Ralph Cook,w1 ralph cook,1610,W1,0.5,1437,2.73,0.28,2.5,1
 7,2026-10-27,Dylan Greenway,Joseph Lake,w1 joseph lake,1479,W1,0,1423,3.18,0.45,2.5,1
 8,2026-11-11,Dylan Greenway,June Evans,w1 june evans,1341,W1,0,1404,3.82,0.64,2.5,1
-9,2026-11-17,Dylan Greenway,James Vincent,w1 james vincent,1325,W1,1,1414,4.48,0.6599999999999999,3.5,1
-10,2026-11-24,Dylan Greenway,Nma-Elietta Abdul-Obitayo,w1 nma-elietta abdul-obitayo,1310,W1,1,1424,5.159999999999999,0.6799999999999999,4.5,1
+9,2026-11-17,Dylan Greenway,James Vincent,w1 james vincent,1310,W1,1,1414,4.5,0.6799999999999999,3.5,1
+10,2026-11-24,Dylan Greenway,Nma-Elietta Abdul-Obitayo,w1 nma-elietta abdul-obitayo,1310,W1,1,1423,5.18,0.6799999999999999,4.5,1
 1,2026-08-21,Dylan Orford,Chris Thompson,g1 chris thompson,1453,G1,0,1301,0.31,0.31,0,1
 2,2026-08-22,Dylan Orford,Ben Hannigan,e1 ben hannigan,1503,E1,0,1293,0.56,0.25,0,1
 3,2026-08-23,Dylan Orford,Clara Deng,e1 clara deng,1470,E1,0,1285,0.8400000000000001,0.28,0,1
@@ -3451,7 +3508,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 9,2026-04-08,Elijah McGinley,Daarshik Haldar,d1 daarshik haldar,1344,D1,0,1455,3.86,0.72,2,1
 1,2026-10-10,Elijah McGinley,Erik Elgersma,w1 erik elgersma,1328,W1,1,1465,0.6799999999999999,0.6799999999999999,1,1
 2,2026-10-18,Elijah McGinley,Danylo Shevchenko,e1 danylo shevchenko,1813,E1,0,1461,0.7899999999999999,0.11,1,1
-1,2026-11-18,Elijah Wilshire,Dafydd Davies,w1 dafydd davies,1310,W1,0,1295,0.5,0.5,0,1
+1,2026-11-18,Elijah Wilshire,Dafydd Davies,w1 dafydd davies,1639,W1,0,1306,0.13,0.13,0,1
 1,2026-06-23,Ella Green,Chris Perry,g1 chris perry,1389,G1,1,1607,0.77,0.77,1,1
 1,2026-07-13,Ella Green,Bob Wiltshire,g1 bob wiltshire,1552,G1,1,1620,0.58,0.58,1,1
 2,2026-08-21,Ella Green,Richard Swales,e1 richard swales,1446,E1,1,1628,1.3,0.72,2,1
@@ -3464,6 +3521,10 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 9,2026-10-31,Ella Green,John Chandler,NA,1445,ENG,1,1629,5.28,0.72,6,1
 10,2026-11-01,Ella Green,Paul Gardiner,NA,1582,ENG,1,1643,5.819999999999999,0.54,7,1
 11,2026-11-01,Ella Green,Hector Hu,NA,1647,ENG,0,1629,6.26,0.44,7,2
+12,2026-11-20,Ella Green,Wayne Edwards,NA,1,E1,1,1629,7.26,1,8,1
+13,2026-11-21,Ella Green,Joseph Lake,w1 joseph lake,1479,W1,0.5,1624,7.94,0.6799999999999999,8.5,1
+14,2026-11-21,Ella Green,Mike Stannard,g1 mike stannard,1566,G1,0,1607,8.5,0.56,8.5,2
+15,2026-11-22,Ella Green,Jonathan Edwards,e1 jonathan edwards,1441,E1,1,1616,9.219999999999999,0.72,9.5,1
 1,2026-11-10,Elle King,Raga Sreya Mandadapu,e1 raga sreya mandadapu,1411,E1,0,1452,0.58,0.58,0,1
 1,2026-01-27,Elliott Chapman,Ian Phillips,w1 ian phillips,1594,W1,1,1702,0.64,0.64,1,1
 2,2026-01-28,Elliott Chapman,Joseph Durk,w1 joseph durk,1764,W1,1,1720,1.04,0.4,2,1
@@ -3621,7 +3682,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 2,2026-09-22,Emyr Roberts,Lef Zografos,e1 lef zografos,1820,E1,0,1727,1.16,0.42,0,1
 3,2026-09-28,Emyr Roberts,Robert Wallace,e1 robert wallace,1563,E1,1,1735,1.92,0.76,1,1
 4,2026-10-06,Emyr Roberts,Dai James,e1 dai james,1820,E1,0.5,1737,2.34,0.42,1.5,1
-5,2026-10-27,Emyr Roberts,Steve Jones,e1 steve jones,1826,E1,0,1725,2.75,0.41000000000000003,1.5,1
+5,2026-10-27,Emyr Roberts,Steve Jones,e1 steve jones,1826,E1,0,1725,2.75,0.41,1.5,1
 6,2026-11-24,Emyr Roberts,Chris Peters,e1 chris peters,1700,E1,0,1707,3.34,0.59,1.5,1
 1,2026-01-13,Emyr-Wyn Francis,Derek Bellamy,w1 derek bellamy,1468,W1,0,1312,0.3,0.3,0,1
 2,2026-02-03,Emyr-Wyn Francis,Janet Evans,w1 janet evans,1310,W1,1,1327,0.82,0.52,1,1
@@ -3706,8 +3767,8 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 1,2026-10-10,Ethan Tirukoti,Noah Bambrick,d1 noah bambrick,1310,D1,1,1325,0.5,0.5,1,1
 2,2026-11-21,Ethan Tirukoti,Robert Bradley,w1 robert bradley,1606,W1,0,1320,0.65,0.15000000000000002,1,1
 3,2026-11-21,Ethan Tirukoti,Spencer Ripley,w1 spencer ripley,1435,W1,0,1311,0.98,0.32999999999999996,1,2
-4,2026-11-22,Ethan Tirukoti,Raju Md Rahim Uddin,NA,1,Pending,0,1281,1.98,1,1,1
-5,2026-11-22,Ethan Tirukoti,Paul Thomas,w1 paul thomas,1427,W1,0,1270,2.32,0.33999999999999997,1,2
+4,2026-11-22,Ethan Tirukoti,Raju Md Rahim Uddin,NA,1310,Est,0,1296,1.48,0.5,1,1
+5,2026-11-22,Ethan Tirukoti,Paul Thomas,w1 paul thomas,1427,W1,0,1285,1.82,0.33999999999999997,1,2
 1,2026-01-28,Eva Gregot,Adam Walters,w1 adam walters,1541,W1,0,1654,0.68,0.68,0,1
 1,2026-02-04,Evan Daniels,Osian Holgate,e1 osian holgate,1320,E1,0,1323,0.53,0.53,0,1
 2,2026-03-10,Evan Daniels,Matt S Davies,e1 matt s davies,1650,E1,0,1319,0.67,0.14,0,1
@@ -3753,8 +3814,8 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 4,2026-10-19,Ewan Ferguson,Carl Halpin,w1 carl halpin,1634,W1,1,1848,3.06,0.76,3.5,1
 6,2026-11-03,Ewan Ferguson,Martin C Jones,d1 martin c jones,1885,D1,0,1844,4.26,0.43000000000000005,4.5,1
 7,2026-11-20,Ewan Ferguson,Les Philpin,w1 les philpin,1724,W1,1,1850,4.92,0.6599999999999999,5.5,1
-9,2026-11-21,Ewan Ferguson,Wahid Ahmed,NA,1,E1,1,1840,6.430000000000001,1,6.5,1
-10,2026-11-22,Ewan Ferguson,James Choung,e1 james choung,1653,E1,0,1825,7.17,0.74,6.5,1
+9,2026-11-21,Ewan Ferguson,Wahid Ahmed,e1 wahid ahmed,1591,E1,1,1844,6.24,0.81,6.5,1
+10,2026-11-22,Ewan Ferguson,James Choung,e1 james choung,1653,E1,0,1829,6.98,0.74,6.5,1
 1,2026-01-26,Ewan Goodjohn,Ieuan Thomas,e1 ieuan thomas,1465,E1,1,1604,0.68,0.68,1,1
 2,2026-02-02,Ewan Goodjohn,Kam Choo Yin,e1 kam choo yin,1755,E1,0.5,1610,0.96,0.28,1.5,1
 3,2026-02-18,Ewan Goodjohn,Andrei Zhuravlev,e1 andrei zhuravlev,1638,E1,1,1627,1.4,0.44,2.5,1
@@ -3953,6 +4014,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 7,2026-08-31,Gareth Holyfield,Ethan Tsang,NA,1420,ENG,0,1389,2.63,0.5,1.5,1
 9,2026-10-14,Gareth Holyfield,Sion Roberts,NA,1,G1,0,1369,4.3,1,2.5,1
 10,2026-10-20,Gareth Holyfield,Evan Morgan,g1 evan morgan,1391,G1,0,1352,4.85,0.55,2.5,1
+11,2026-11-25,Gareth Holyfield,Alex Stephens,g1 alex stephens,1310,G1,0,1333,5.51,0.6599999999999999,2.5,1
 1,2026-01-13,Gareth Morris,Tom Rosenberg,NA,1923,ENG,0,2005,0.63,0.63,0,1
 2,2026-01-19,Gareth Morris,Kevin J Thurlow,NA,2029,ENG,1,2016,1.11,0.48,1,1
 3,2026-02-03,Gareth Morris,Michael J Ashworth,NA,2118,ENG,0,2008,1.47,0.36,1,1
@@ -4254,14 +4316,14 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 5,2026-09-30,George Turner,Joshua McKenna,e1 joshua mckenna,1896,E1,0.5,1941,2.4,0.55,3,1
 6,2026-10-14,George Turner,Joshua McKenna,e1 joshua mckenna,1896,E1,1,1950,2.9499999999999997,0.55,4,1
 7,2026-10-21,George Turner,Bill Hunt,e1 bill hunt,1786,E1,1,1956,3.64,0.69,5,1
-8,2026-10-28,George Turner,Tim Kett,e1 tim kett,2210,E1,0.5,1963,3.8099999999999996,0.17,5.5,1
+8,2026-10-28,George Turner,Tim Kett,e1 tim kett,2210,E1,0.5,1963,3.81,0.17,5.5,1
 9,2026-11-02,George Turner,Alan Chapman,e1 alan chapman,1947,E1,1,1973,4.28,0.47000000000000003,6.5,1
 10,2026-11-11,George Turner,Peter Quinn,e1 peter quinn,1768,E1,1,1979,5,0.72,7.5,1
 11,2026-11-18,George Turner,Lachlan Tyrrell,e1 lachlan tyrrell,2022,E1,0.5,1982,5.37,0.37,8,1
 12,2026-11-23,George Turner,Gareth Yeo,e1 gareth yeo,2068,E1,1,1995,5.68,0.31,9,1
 13,2026-11-25,George Turner,Joe Fathallah,e1 joe fathallah,2027,E1,0,1988,6.04,0.36,9,1
 1,2026-07-02,George Walters,Harry Harling,d1 harry harling,1341,D1,0,1382,0.58,0.58,0,1
-2,2026-10-27,George Walters,Harry Harling,d1 harry harling,1341,D1,0.5,1380,1.1600000000000001,0.58,0.5,1
+2,2026-10-27,George Walters,Harry Harling,d1 harry harling,1341,D1,0.5,1380,1.16,0.58,0.5,1
 3,2026-11-17,George Walters,Osian Griffiths,d1 osian griffiths,1310,D1,1,1391,1.79,0.63,1.5,1
 1,2026-01-14,Georgi Korovski,Nora Li,e1 nora li,1700,E1,0,1958,0.83,0.83,0,1
 2,2026-01-21,Georgi Korovski,Liam Penny,e1 liam penny,1819,E1,0,1944,1.54,0.71,0,1
@@ -4427,11 +4489,11 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 20,2026-11-15,Glyn Hill,Lee Ferguson,NA,1821,Est,0,1662,8.57,0.19,11.5,2
 21,2026-11-17,Glyn Hill,Steffani Dimitrova,w1 steffani dimitrova,1433,W1,0.5,1656,9.26,0.69,12,1
 22,2026-11-20,Glyn Hill,Joseph Lake,w1 joseph lake,1479,W1,0,1637,9.89,0.63,12,1
-23,2026-11-21,Glyn Hill,Samuel Lee,w1 samuel lee,1500,W1,0,1619,10.49,0.6,12,1
-24,2026-11-21,Glyn Hill,John Ward,w1 john ward,1382,W1,1,1626,11.239999999999998,0.75,13,2
-25,2026-11-22,Glyn Hill,Robert Narayan-Taylor,d1 robert narayan-taylor,1575,D1,0,1611,11.739999999999998,0.5,13,1
-26,2026-11-22,Glyn Hill,Riley Fitzpatrick,w1 riley fitzpatrick,1369,W1,0,1588,12.5,0.76,13,2
-27,2026-11-24,Glyn Hill,Samuel Lee,w1 samuel lee,1500,W1,1,1600,13.1,0.6,14,1
+23,2026-11-21,Glyn Hill,Samuel Lee,w1 samuel lee,1764,W1,0,1630,10.139999999999999,0.25,12,1
+24,2026-11-21,Glyn Hill,John Ward,w1 john ward,1382,W1,1,1637,10.89,0.75,13,2
+25,2026-11-22,Glyn Hill,Robert Narayan-Taylor,d1 robert narayan-taylor,1575,D1,0,1622,11.39,0.5,13,1
+26,2026-11-22,Glyn Hill,Riley Fitzpatrick,w1 riley fitzpatrick,1369,W1,0,1599,12.15,0.76,13,2
+27,2026-11-24,Glyn Hill,Samuel Lee,w1 samuel lee,1764,W1,1,1622,12.4,0.25,14,1
 1,2026-01-06,Govind Anandkumar,Jonathan James,e1 jonathan james,2052,E1,0,1841,0.23,0.23,0,1
 2,2026-01-27,Govind Anandkumar,Otto Bartlett-Davis,e1 otto bartlett-davis,1659,E1,0.5,1836,0.98,0.75,0.5,1
 3,2026-02-17,Govind Anandkumar,Andrew Di-Vetta,e1 andrew di-vetta,1948,E1,1,1849,1.34,0.36,1.5,1
@@ -4644,7 +4706,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 1,2026-09-07,Gwynfor Rees,Lucas Zheng,e1 lucas zheng,1714,E1,1,2014,0.8500000000000001,0.8500000000000001,1,1
 2,2026-10-05,Gwynfor Rees,Chris Peters,e1 chris peters,1700,E1,1,2017,1.71,0.8600000000000001,2,1
 3,2026-10-26,Gwynfor Rees,Emma Kong,e1 emma kong,1912,E1,0,2004,2.3499999999999996,0.64,2,1
-4,2026-10-28,Gwynfor Rees,Joe Fathallah,e1 joe fathallah,2027,E1,0,1995,2.8299999999999996,0.48000000000000004,2,1
+4,2026-10-28,Gwynfor Rees,Joe Fathallah,e1 joe fathallah,2027,E1,0,1995,2.8299999999999996,0.48,2,1
 5,2026-11-23,Gwynfor Rees,Guy Wagner,e1 guy wagner,1895,E1,1,2001,3.4899999999999998,0.6599999999999999,3,1
 1,2026-01-07,Hamid Farani Sani,Alex Bullen,e1 alex bullen,2221,E1,0,1821,0.1,0.1,0,1
 2,2026-01-13,Hamid Farani Sani,Jeremy Jones,e1 jeremy jones,1643,E1,1,1826,0.84,0.74,1,1
@@ -4687,7 +4749,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 1,2026-07-02,Harry Harling,George Walters,d1 george walters,1400,D1,1,1359,0.42,0.42,1,1
 2,2026-10-10,Harry Harling,Farouq Nasir,w1 farouq nasir,1693,W1,0,1355,0.54,0.12,1,1
 3,2026-10-26,Harry Harling,Richard Baker,d1 richard baker,1482,D1,1,1376,0.8500000000000001,0.31,2,1
-4,2026-10-27,Harry Harling,George Walters,d1 george walters,1400,D1,0.5,1378,1.27,0.42000000000000004,2.5,1
+4,2026-10-27,Harry Harling,George Walters,d1 george walters,1400,D1,0.5,1378,1.27,0.42,2.5,1
 5,2026-11-17,Harry Harling,Kieran Williams,d1 kieran williams,1445,D1,1,1398,1.62,0.35,3.5,1
 1,2026-02-02,Haydn Parry,Matthew Dodsley,NA,1846,ENG,0.5,1854,0.51,0.51,0.5,1
 2,2026-03-04,Haydn Parry,Martin Hargreaves,NA,1701,ENG,0.5,1850,1.22,0.71,1,1
@@ -5047,7 +5109,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 4,2026-09-29,Ieuan Bevan-Jones,Toby Reckless,e1 toby reckless,1406,E1,0,1539,2.18,0.6699999999999999,2.5,1
 5,2026-10-07,Ieuan Bevan-Jones,Constantine Popov,e1 constantine popov,1489,E1,0.5,1537,2.74,0.56,3,1
 6,2026-10-21,Ieuan Bevan-Jones,Angel Srivastava,e1 angel srivastava,1501,E1,1,1551,3.28,0.54,4,1
-7,2026-10-28,Ieuan Bevan-Jones,Adam Barry,e1 adam barry,1450,E1,1,1562,3.8899999999999997,0.61,5,1
+7,2026-10-28,Ieuan Bevan-Jones,Adam Barry,e1 adam barry,1450,E1,1,1562,3.89,0.61,5,1
 8,2026-11-11,Ieuan Bevan-Jones,Stuart Enoch,e1 stuart enoch,1545,E1,0,1548,4.37,0.48000000000000004,5,1
 9,2026-11-25,Ieuan Bevan-Jones,Finley Jones,e1 finley jones,1438,E1,1,1559,5,0.63,6,1
 1,2026-01-14,Ieuan Thomas,Finley Jones,e1 finley jones,1419,E1,0,1448,0.57,0.57,0,1
@@ -5283,8 +5345,8 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 6,2026-10-16,Jack Mason,Nick Hale,w1 nick hale,1472,W1,0,1467,3.3099999999999996,0.51,3,1
 7,2026-10-22,Jack Mason,Spencer Ripley,w1 spencer ripley,1435,W1,1,1480,3.87,0.56,4,1
 8,2026-10-28,Jack Mason,Neil Stuart,w1 neil stuart,1637,W1,0,1471,4.1499999999999995,0.28,4,1
-9,2026-11-18,Jack Mason,Samuel Lee,w1 samuel lee,1500,W1,0,1458,4.619999999999999,0.47000000000000003,4,1
-10,2026-11-24,Jack Mason,Dafydd Davies,w1 dafydd davies,1310,W1,0,1436,5.34,0.72,4,1
+9,2026-11-18,Jack Mason,Samuel Lee,w1 samuel lee,1764,W1,0,1467,4.31,0.16,4,1
+10,2026-11-24,Jack Mason,Dafydd Davies,w1 dafydd davies,1639,W1,0,1458,4.59,0.28,4,1
 1,2026-01-06,Jack Patullo,David Taylor,NA,1562,ENG,1,1518,0.41,0.41,1,1
 2,2026-01-13,Jack Patullo,Evan Hughes,NA,1448,ENG,0,1500,0.98,0.57,1,1
 3,2026-01-15,Jack Patullo,Nigel Scott,NA,1728,ENG,1,1524,1.19,0.21,2,1
@@ -5357,6 +5419,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 3,2026-05-17,Jacob Parr,David Norris,g1 david norris,1677,G1,1,1513,0.57,0.27,1,2
 1,2026-09-15,Jacob Parr,Mike Stannard,g1 mike stannard,1566,G1,1,1530,0.42,0.42,1,1
 2,2026-10-20,Jacob Parr,Adam Jenkins,g1 adam jenkins,1713,G1,0,1523,0.6599999999999999,0.24,1,1
+3,2026-11-24,Jacob Parr,Reuben Thomas-Davis,g1 reuben thomas-davis,1620,G1,0,1513,1.01,0.35,1,1
 1,2026-01-06,Jai Hrithvik Adithya Are,Seb Hoccom,e1 seb hoccom,1571,E1,0,1689,0.69,0.69,0,1
 2,2026-01-13,Jai Hrithvik Adithya Are,Toby Blankley,e1 toby blankley,1626,E1,1,1701,1.31,0.62,1,1
 3,2026-01-14,Jai Hrithvik Adithya Are,Chris Fox,e1 chris fox,1514,E1,1,1708,2.07,0.76,2,1
@@ -5441,6 +5504,9 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 32,2026-10-20,Jai Hrithvik Adithya Are,Samuel Ortiz Contreras,NA,1541,FIDE,0.5,1642,16.810000000000002,0.6699999999999999,16,1
 33,2026-10-20,Jai Hrithvik Adithya Are,Nestor Klaus,NA,1574,FIDE,0,1623,17.439999999999998,0.63,16,2
 34,2026-11-10,Jai Hrithvik Adithya Are,Andy Basford,e1 andy basford,1580,E1,1,1634,18.06,0.62,17,1
+35,2026-11-21,Jai Hrithvik Adithya Are,Alan Young,w1 alan young,2021,W1,0,1631,18.18,0.12000000000000001,17,1
+36,2026-11-22,Jai Hrithvik Adithya Are,Jake Hurley,e1 jake hurley,1962,E1,0,1626,18.330000000000002,0.15000000000000002,17,1
+37,2026-11-22,Jai Hrithvik Adithya Are,Ben Brewer,d1 ben brewer,1937,D1,0,1621,18.5,0.17,17,2
 1,2026-01-07,Jake Hurley,Gwynfor Rees,e1 gwynfor rees,2032,E1,0,1930,0.37,0.37,0,1
 2,2026-01-21,Jake Hurley,Guy Wagner,e1 guy wagner,1877,E1,1,1938,0.96,0.59,1,1
 3,2026-02-04,Jake Hurley,Matthew Davies,e1 matthew davies,1982,E1,1,1949,1.4,0.44,2,1
@@ -5460,9 +5526,18 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 9,2026-10-22,Jake Hurley,Daan Schaink,NA,1818,FIDE,0.5,1964,5.430000000000001,0.7,5.5,1
 10,2026-10-23,Jake Hurley,Laurin Perkampus,NA,2165,FIDE,1,1979,5.67,0.24,6.5,1
 11,2026-11-04,Jake Hurley,Gwyn Havard,e1 gwyn havard,1773,E1,1,1984,6.42,0.75,7.5,1
+23,2026-11-06,Jake Hurley,Ioannis Lentzos,NA,2249,ENG,0.5,2014,12.91,0.16,15.5,1
+21,2026-11-07,Jake Hurley,Ilia Malinovskii,NA,2190,ENG,0,2003,12.46,0.21000000000000002,14.5,2
+22,2026-11-07,Jake Hurley,Aritro Chakravarty,NA,2116,FIDE,0.5,2007,12.75,0.29000000000000004,15,1
+20,2026-11-08,Jake Hurley,Mehmet Alper Dincer,NA,1777,FIDE,1,2008,12.25,0.74,14.5,1
 12,2026-11-10,Jake Hurley,Otto Bartlett-Davis,e1 otto bartlett-davis,1773,E1,0.5,1979,7.17,0.75,8,1
 13,2026-11-11,Jake Hurley,Lucas Zheng,e1 lucas zheng,1714,E1,1,1983,7.98,0.81,9,1
 14,2026-11-18,Jake Hurley,Bill Harle,e1 bill harle,1808,E1,1,1989,8.69,0.71,10,1
+15,2026-11-20,Jake Hurley,Adam Woodruff,d1 adam woodruff,1987,D1,1,1999,9.15,0.46,11,1
+16,2026-11-21,Jake Hurley,Adam Dalton,w1 adam dalton,2093,W1,0,1993,9.47,0.32,11,1
+17,2026-11-21,Jake Hurley,Adam May,w1 adam may,1955,W1,0.5,1993,9.98,0.51,11.5,2
+18,2026-11-22,Jake Hurley,Jai Hrithvik Adithya Are,e1 jai hrithvik adithya are,1667,E1,1,1996,10.83,0.8500000000000001,12.5,1
+19,2026-11-22,Jake Hurley,Andrew Di-Vetta,e1 andrew di-vetta,1835,E1,1,2002,11.51,0.6799999999999999,13.5,2
 1,2026-01-06,Jakob Josh-Wright,Dylan Greenway,w1 dylan greenway,1478,W1,0,1302,0.28,0.28,0,1
 2,2026-01-23,Jakob Josh-Wright,John Giannini,w1 john giannini,1310,W1,1,1317,0.78,0.5,1,1
 3,2026-01-27,Jakob Josh-Wright,John Ward,w1 john ward,1370,W1,1,1334,1.19,0.41,2,1
@@ -5481,7 +5556,9 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 7,2026-10-18,Jakob Josh-Wright,Archie Jones,e1 archie jones,1805,E1,0,1401,2.51,0.1,4,1
 8,2026-10-21,Jakob Josh-Wright,Joseph Lake,w1 joseph lake,1479,W1,0,1391,2.84,0.32999999999999996,4,1
 9,2026-10-27,Jakob Josh-Wright,Pugalnanthy Amirthalingam,w1 pugalnanthy amirthalingam,1310,W1,0,1374,3.4099999999999997,0.5700000000000001,4,1
-10,2026-11-17,Jakob Josh-Wright,John Davies,w1 john davies,1460,W1,1,1394,3.77,0.36,5,1
+10,2026-11-17,Jakob Josh-Wright,John Davies,w1 john davies,1460,W1,1,1407,3.3299999999999996,0.36,5,1
+11,2026-11-28,Jakob Josh-Wright,Torsten Ensor,NA,1511,ENG,0,1398,3.62,0.29000000000000004,5,1
+12,2026-11-28,Jakob Josh-Wright,Shaheer Khorrum,NA,1569,ENG,0,1391,3.8499999999999996,0.23,5,2
 1,2026-01-27,James Choung,Samarth Chawla,e1 samarth chawla,1440,E1,1,1583,0.68,0.68,1,1
 2,2026-02-17,James Choung,Rishi Choudhuri,w1 rishi choudhuri,1570,W1,1,1597,1.18,0.5,2,1
 3,2026-03-03,James Choung,Archie Jones,e1 archie jones,1626,E1,0,1585,1.6,0.42,2,1
@@ -5543,6 +5620,10 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 32,2026-10-06,James Choung,Russell Dodington,e1 russell dodington,1813,E1,0,1686,13.89,0.28,15,1
 37,2026-11-01,James Choung,Samuele Scarpignato,e1 samuele scarpignato,1681,E1,1,1722,15.69,0.46,18,1
 38,2026-11-16,James Choung,Sergio Esteves,e1 sergio esteves,1825,E1,0.5,1729,15.96,0.27,18.5,1
+39,2026-11-20,James Choung,Gareth Harper,w1 gareth harper,1640,W1,0.5,1728,16.479999999999997,0.52,19,1
+40,2026-11-21,James Choung,Ian Hayes,d1 ian hayes,1830,D1,1,1750,16.75,0.27,20,1
+41,2026-11-21,James Choung,Jon Tuson,d1 jon tuson,1799,D1,0,1741,17.05,0.3,20,2
+42,2026-11-22,James Choung,Ewan Ferguson,d1 ewan ferguson,1839,D1,1,1764,17.310000000000002,0.26,21,1
 1,2026-09-17,James Coward,Peter Tarlan,NA,1604,ENG,0,1441,0.29000000000000004,0.29000000000000004,0,1
 2,2026-09-18,James Coward,Sophie Sharpe,n1 sophie sharpe,1441,N1,1,1456,0.8,0.51,1,1
 3,2026-09-19,James Coward,Kevin Rayner,NA,1593,ENG,0.5,1462,1.11,0.31,1.5,1
@@ -5675,9 +5756,9 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 1,2026-09-23,James Vincent,Ramesh Arjunan,w1 ramesh arjunan,1366,W1,0,1312,0.44,0.44,0,1
 2,2026-09-29,James Vincent,Abel Griffiths,w1 abel griffiths,1310,W1,1,1326,0.96,0.52,1,1
 3,2026-10-18,James Vincent,Adam Sarwar,e1 adam sarwar,1512,E1,0,1318,1.21,0.25,1,1
-4,2026-10-27,James Vincent,John Ward,w1 john ward,1382,W1,0,1306,1.6300000000000001,0.42000000000000004,1,1
-5,2026-11-17,James Vincent,Dylan Greenway,w1 dylan greenway,1444,W1,0,1296,1.97,0.33999999999999997,1,1
-6,2026-11-24,James Vincent,Paul Thomas,w1 paul thomas,1427,W1,0,1285,2.3299999999999996,0.36,1,1
+4,2026-10-27,James Vincent,John Ward,w1 john ward,1382,W1,0,1306,1.63,0.42,1,1
+5,2026-11-17,James Vincent,Dylan Greenway,w1 dylan greenway,1444,W1,0,1284,1.8800000000000001,0.32,1,1
+6,2026-11-24,James Vincent,Paul Thomas,w1 paul thomas,1427,W1,0,1274,2.22,0.33999999999999997,1,1
 1,2026-02-11,James Will,Catriona Coutts,n1 catriona coutts,1769,N1,0,1517,0.2,0.2,0,1
 2,2026-03-24,James Will,Stuart Hamilton,n1 stuart hamilton,1521,N1,0.5,1517,0.7,0.5,0.5,1
 3,2026-04-29,James Will,Thaarun Prabagar,n1 thaarun prabagar,1363,N1,1,1526,1.42,0.72,1.5,1
@@ -5798,7 +5879,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 6,2026-10-07,Jamie Wilson,Peter Watkins,e1 peter watkins,1426,E1,0,1471,3.22,0.49,5,1
 7,2026-10-14,Jamie Wilson,S Wyn Howells,e1 s wyn howells,1691,E1,1,1495,3.3899999999999997,0.17,6,1
 8,2026-10-19,Jamie Wilson,Rishi Choudhuri,w1 rishi choudhuri,1602,W1,0,1488,3.65,0.26,6,1
-9,2026-10-28,Jamie Wilson,Finley Jones,e1 finley jones,1438,E1,1,1504,4.119999999999999,0.47000000000000003,7,1
+9,2026-10-28,Jamie Wilson,Finley Jones,e1 finley jones,1438,E1,1,1504,4.119999999999999,0.47,7,1
 10,2026-11-03,Jamie Wilson,William O'Connor-Gunston,e1 william o'connor-gunston,1310,E1,1,1514,4.7700000000000005,0.65,8,1
 11,2026-11-11,Jamie Wilson,Sam Rhydderch,e1 sam rhydderch,1539,E1,0,1504,5.1,0.32999999999999996,8,1
 12,2026-11-18,Jamie Wilson,Adam Barry,e1 adam barry,1450,E1,0,1491,5.55,0.45,8,1
@@ -5863,7 +5944,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 3,2026-09-30,Jeff Boyce,Steve Edwards,w1 steve edwards,1591,W1,0,1396,1.22,0.25,1,1
 4,2026-10-07,Jeff Boyce,Jakob Josh-Wright,w1 jakob josh-wright,1357,W1,0,1379,1.79,0.5700000000000001,1,1
 5,2026-10-21,Jeff Boyce,Advik Ram,w1 advik ram,1406,W1,0,1365,2.29,0.5,1,1
-6,2026-10-27,Jeff Boyce,Bradley Evans,w1 bradley evans,1600,W1,0,1357,2.53,0.24000000000000002,1,1
+6,2026-10-27,Jeff Boyce,Bradley Evans,w1 bradley evans,1600,W1,0,1357,2.53,0.24,1,1
 7,2026-10-28,Jeff Boyce,Advik Samiaiya,w1 advik samiaiya,1485,W1,0,1346,2.9099999999999997,0.38,1,1
 8,2026-11-04,Jeff Boyce,Simon Browning,w1 simon browning,1310,W1,0,1327,3.54,0.63,1,1
 9,2026-11-11,Jeff Boyce,John Davies,w1 john davies,1460,W1,0,1314,3.96,0.42000000000000004,1,1
@@ -5977,11 +6058,14 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 26,2026-10-21,Joe Fathallah,Jean Lamblin,NA,2105,FIDE,0,2033,14.19,0.39,14.5,1
 27,2026-10-22,Joe Fathallah,Patriek Tromp,NA,2031,FIDE,1,2043,14.68,0.49,15.5,1
 28,2026-10-23,Joe Fathallah,Bob Merx,NA,2008,FIDE,0.5,2043,15.21,0.53,16,1
-29,2026-10-28,Joe Fathallah,Gwynfor Rees,e1 gwynfor rees,2011,E1,1,2052,15.729999999999999,0.52,17,1
+29,2026-10-28,Joe Fathallah,Gwynfor Rees,e1 gwynfor rees,2011,E1,1,2052,15.73,0.52,17,1
 31,2026-11-01,Joe Fathallah,Daniel Wilmot,e1 daniel wilmot,2039,E1,0,2032,16.72,0.48000000000000004,17,1
 30,2026-11-04,Joe Fathallah,Lachlan Tyrrell,e1 lachlan tyrrell,2022,E1,0,2042,16.24,0.51,17,1
 32,2026-11-11,Joe Fathallah,James Tapp,e1 james tapp,2201,E1,0,2027,16.99,0.27,17,1
 33,2026-11-18,Joe Fathallah,Piotr Graczyk,e1 piotr graczyk,1718,E1,1,2030,17.85,0.8600000000000001,18,1
+35,2026-11-20,Joe Fathallah,Donovan Sipho,w1 donovan sipho,1802,W1,1,2041,19.279999999999998,0.7899999999999999,20,1
+36,2026-11-22,Joe Fathallah,Sam Jukes,e1 sam jukes,2043,E1,0.5,2042,19.759999999999998,0.48000000000000004,20.5,1
+37,2026-11-22,Joe Fathallah,Adam Dalton,w1 adam dalton,2093,W1,0,2034,20.17,0.41000000000000003,20.5,2
 34,2026-11-25,Joe Fathallah,George Turner,e1 george turner,1929,E1,1,2037,18.49,0.64,19,1
 1,2026-01-07,Joe Morton,Mark Rummery,d1 mark rummery,1546,D1,0,1712,0.75,0.75,0,1
 2,2026-01-14,Joe Morton,Ewan Ferguson,d1 ewan ferguson,1832,D1,0,1701,1.11,0.36,0,1
@@ -6125,6 +6209,12 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 49,2026-11-01,John A Williams,Tim Robinson,NA,1351,ENG,1,1561,24.95,0.88,20.5,1
 50,2026-11-01,John A Williams,Grant Daly,NA,1651,ENG,0,1544,25.51,0.56,20.5,2
 51,2026-11-03,John A Williams,Kevin Thomas,g1 kevin thomas,1858,G1,0.5,1551,25.79,0.28,21,1
+52,2026-11-20,John A Williams,Jordan Heatman,w1 jordan heatman,1835,W1,0,1541,26.1,0.31,21,1
+53,2026-11-21,John A Williams,Darson Beeston,w1 darson beeston,1715,W1,0.5,1542,26.57,0.47000000000000003,21.5,1
+54,2026-11-21,John A Williams,Paul Bevan,w1 paul bevan,1474,W1,1,1549,27.35,0.7799999999999999,22.5,2
+55,2026-11-22,John A Williams,Liam Penny,e1 liam penny,1794,E1,0,1538,27.71,0.36,22.5,1
+56,2026-11-22,John A Williams,Les Philpin,w1 les philpin,1724,W1,0,1525,28.17,0.46,22.5,2
+57,2026-11-24,John A Williams,Chris Morgan,g1 chris morgan,1718,G1,0,1511,28.630000000000003,0.46,22.5,1
 1,2026-01-07,John Arnold,Les Philpin,w1 les philpin,1701,W1,1,1740,0.54,0.54,1,1
 2,2026-01-14,John Arnold,Duncan Williams,w1 duncan williams,1931,W1,0,1733,0.78,0.24,1,1
 3,2026-01-20,John Arnold,Thomas Mitchell,w1 thomas mitchell,1696,W1,0,1717,1.32,0.54,1,1
@@ -6138,7 +6228,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 11,2026-04-28,John Arnold,Blake Stone,w1 blake stone,1828,W1,0,1671,5.36,0.36,3.5,1
 1,2026-09-23,John Arnold,Moss McCarthy,w1 moss mccarthy,2053,W1,0,1668,0.1,0.1,0,1
 2,2026-09-30,John Arnold,Robert Bradley,w1 robert bradley,1606,W1,1,1680,0.69,0.59,1,1
-3,2026-10-28,John Arnold,Dale Westcott,w1 dale westcott,1903,W1,0,1674,0.9,0.21000000000000002,1,1
+3,2026-10-28,John Arnold,Dale Westcott,w1 dale westcott,1903,W1,0,1674,0.9,0.21,1,1
 4,2026-11-03,John Arnold,Martyn Griffiths,w1 martyn griffiths,1855,W1,0.5,1681,1.1600000000000001,0.26,1.5,1
 5,2026-11-04,John Arnold,Mark Thomas,w1 mark thomas,1991,W1,0,1677,1.3,0.14,1.5,1
 6,2026-11-10,John Arnold,Joshua Richards,w1 joshua richards,1717,W1,1,1694,1.73,0.43000000000000005,2.5,1
@@ -6312,6 +6402,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 7,2026-10-28,John Newcombe,Robert Muza,g1 robert muza,1678,G1,0,1618,2.09,0.44,1.5,1
 8,2026-11-04,John Newcombe,Judd Chidwick,g1 judd chidwick,1820,G1,0.5,1625,2.3499999999999996,0.26,2,1
 9,2026-11-11,John Newcombe,Bob Hurn,e1 bob hurn,1637,E1,0.5,1625,2.8499999999999996,0.5,2.5,1
+10,2026-11-18,John Newcombe,Lucas James,g1 lucas james,1800,G1,0,1617,3.13,0.28,2.5,1
 1,2026-03-18,John Price,Howard Leah,d1 howard leah,1700,D1,0,1589,0.36,0.36,0,1
 2,2026-03-23,John Price,Richard Baker,d1 richard baker,1450,D1,0,1568,1.06,0.7,0,1
 1,2026-07-06,John Price,Ryan Jenkins,NA,1,D1,1,1568,1,1,1,1
@@ -6367,16 +6458,16 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 4,2026-10-06,John Ward,Claire Gorman,w1 claire gorman,1442,W1,0,1348,2.14,0.41,1,1
 5,2026-10-09,John Ward,Tony Williams,w1 tony williams,1420,W1,0,1334,2.59,0.45,1,1
 6,2026-10-27,John Ward,James Vincent,w1 james vincent,1325,W1,1,1347,3.17,0.58,2,1
-7,2026-10-30,John Ward,Torrigan Chapman,w1 torrigan chapman,1310,W1,1,1359,3.77,0.6,3,1
-8,2026-11-04,John Ward,Darson Beeston,w1 darson beeston,1715,W1,0,1355,3.9,0.13,3,1
-9,2026-11-13,John Ward,Riley Fitzpatrick,w1 riley fitzpatrick,1369,W1,0,1339,4.42,0.52,3,1
-10,2026-11-18,John Ward,Nma-Elietta Abdul-Obitayo,w1 nma-elietta abdul-obitayo,1310,W1,1,1351,5.02,0.6,4,1
-11,2026-11-20,John Ward,Rohan Powell,e1 rohan powell,1590,E1,0,1344,5.25,0.23,4,1
-12,2026-11-21,John Ward,Claire Gorman,w1 claire gorman,1442,W1,0,1332,5.659999999999999,0.41000000000000003,4,1
-13,2026-11-21,John Ward,Glyn Hill,w1 glyn hill,1574,W1,0,1325,5.91,0.25,4,2
-14,2026-11-22,John Ward,Chris Thompson,g1 chris thompson,1453,G1,0,1313,6.31,0.4,4,1
-15,2026-11-22,John Ward,Daarshik Haldar,d1 daarshik haldar,1384,D1,0,1298,6.81,0.5,4,2
-16,2026-11-24,John Ward,Oscar Purcell,w1 oscar purcell,1310,W1,1,1310,7.41,0.6,5,1
+7,2026-10-30,John Ward,Torrigan Chapman,w1 torrigan chapman,1310,W1,1,1358,3.79,0.6,3,1
+8,2026-11-04,John Ward,Darson Beeston,w1 darson beeston,1715,W1,0,1354,3.92,0.13,3,1
+9,2026-11-13,John Ward,Riley Fitzpatrick,w1 riley fitzpatrick,1369,W1,0,1339,4.44,0.52,3,1
+10,2026-11-18,John Ward,Nma-Elietta Abdul-Obitayo,w1 nma-elietta abdul-obitayo,1310,W1,1,1351,5.04,0.6,4,1
+11,2026-11-20,John Ward,Rohan Powell,e1 rohan powell,1590,E1,0,1344,5.2700000000000005,0.23,4,1
+12,2026-11-21,John Ward,Claire Gorman,w1 claire gorman,1442,W1,0,1331,5.68,0.41000000000000003,4,1
+13,2026-11-21,John Ward,Glyn Hill,w1 glyn hill,1574,W1,0,1324,5.930000000000001,0.25,4,2
+14,2026-11-22,John Ward,Chris Thompson,g1 chris thompson,1453,G1,0,1312,6.33,0.4,4,1
+15,2026-11-22,John Ward,Daarshik Haldar,d1 daarshik haldar,1384,D1,0,1297,6.83,0.5,4,2
+16,2026-11-24,John Ward,Oscar Purcell,w1 oscar purcell,1310,W1,1,1309,7.430000000000001,0.6,5,1
 1,2026-01-05,John Watts,Martin K Jones,e1 martin k jones,1566,E1,1,1720,0.7,0.7,1,1
 2,2026-01-19,John Watts,James Powell,e1 james powell,1611,E1,1,1731,1.34,0.64,2,1
 3,2026-02-02,John Watts,Mark Reckless,e1 mark reckless,1482,E1,1,1737,2.13,0.79,3,1
@@ -6462,7 +6553,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 12,2026-06-13,Jonathan Baker,Dave Squire,d1 dave squire,1600,D1,0,1552,5.85,0.51,4,1
 1,2026-09-16,Jonathan Baker,Spencer Ripley,w1 spencer ripley,1435,W1,1,1562,0.6599999999999999,0.6599999999999999,1,1
 2,2026-09-22,Jonathan Baker,Dylan Greenway,w1 dylan greenway,1444,W1,1,1573,1.31,0.65,2,1
-3,2026-10-28,Jonathan Baker,Glyn Hill,w1 glyn hill,1574,W1,0,1559,1.78,0.47000000000000003,2,1
+3,2026-10-28,Jonathan Baker,Glyn Hill,w1 glyn hill,1574,W1,0,1559,1.78,0.47,2,1
 4,2026-11-03,Jonathan Baker,Carl Halpin,w1 carl halpin,1634,W1,0,1547,2.16,0.38,2,1
 5,2026-11-10,Jonathan Baker,Cameron Ferguson,w1 cameron ferguson,1408,W1,1,1556,2.86,0.7,3,1
 6,2026-11-11,Jonathan Baker,Paul Headon,w1 paul headon,1674,W1,0,1546,3.19,0.32999999999999996,3,1
@@ -6474,6 +6565,11 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 5,2026-01-25,Jonathan Edwards,David Belochkin,e1 david belochkin,1561,E1,1,1441,1.42,0.31,2,2
 1,2026-09-01,Jonathan Edwards,Chris Peters,e1 chris peters,1700,E1,0,1435,0.18,0.18,0,1
 2,2026-11-17,Jonathan Edwards,David Rovaretti,e1 david rovaretti,1747,E1,0,1431,0.32999999999999996,0.15000000000000002,0,1
+3,2026-11-20,Jonathan Edwards,Paul Thomas,w1 paul thomas,1427,W1,1,1445,0.8500000000000001,0.52,1,1
+4,2026-11-21,Jonathan Edwards,John Giannini,w1 john giannini,1310,W1,1,1455,1.53,0.6799999999999999,2,1
+5,2026-11-21,Jonathan Edwards,Bob Hurn,e1 bob hurn,1637,E1,0.5,1463,1.77,0.24000000000000002,2.5,2
+6,2026-11-22,Jonathan Edwards,Robert Bradley,w1 robert bradley,1606,W1,0,1454,2.05,0.28,2.5,1
+7,2026-11-22,Jonathan Edwards,Ella Green,g1 ella green,1607,G1,0,1446,2.3299999999999996,0.28,2.5,2
 1,2026-01-06,Jonathan Gilbert,Joseph Addis,g1 joseph addis,1926,G1,0.5,2003,0.61,0.61,0.5,1
 2,2026-01-07,Jonathan Gilbert,Matthew Davies,e1 matthew davies,1982,E1,0.5,2002,1.14,0.53,1,1
 3,2026-01-20,Jonathan Gilbert,Mark Adams,g1 mark adams,1863,G1,0.5,1998,1.83,0.69,1.5,1
@@ -6503,6 +6599,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 7,2026-10-26,Jonathan Gilbert,Nick Van Noorden,e1 nick van noorden,2007,E1,1,2069,3.7,0.52,6,1
 6,2026-10-28,Jonathan Gilbert,Wutong Chen,e1 wutong chen,2000,E1,1,2059,3.18,0.53,5,1
 8,2026-11-09,Jonathan Gilbert,Daniel Wilmot,e1 daniel wilmot,2039,E1,1,2079,4.18,0.48000000000000004,7,1
+9,2026-11-18,Jonathan Gilbert,Mark Adams,g1 mark adams,1954,G1,0.5,2077,4.78,0.6,7.5,1
 1,2026-01-06,Jonathan James,Govind Anandkumar,e1 govind anandkumar,1846,E1,1,2057,0.77,0.77,1,1
 2,2026-02-10,Jonathan James,Steve Jones,e1 steve jones,1801,E1,1,2060,1.58,0.81,2,1
 3,2026-03-02,Jonathan James,Mike Gale,e1 mike gale,1837,E1,1,2065,2.36,0.78,3,1
@@ -6695,6 +6792,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 3,2026-02-18,Joseph Addis,Ben Richards,g1 ben richards,1621,G1,0.5,1923,1.66,0.85,1.5,1
 1,2026-09-09,Joseph Addis,Simon Tang,g1 simon tang,1757,G1,0,1909,0.72,0.72,0,1
 2,2026-11-04,Joseph Addis,Paul Scott,g1 paul scott,1716,G1,0.5,1903,1.49,0.77,0.5,1
+3,2026-11-18,Joseph Addis,Richard Miles,g1 richard miles,1964,G1,0.5,1904,1.93,0.44,1,1
 1,2026-01-23,Joseph Browse,Arush Ajai Murthy,e1 arush ajai murthy,1703,E1,0.5,1845,0.7,0.7,0.5,1
 2,2026-01-24,Joseph Browse,Otto Bartlett-Davis,e1 otto bartlett-davis,1659,E1,1,1850,1.45,0.75,1.5,1
 3,2026-01-24,Joseph Browse,Jack Bull,g1 jack bull,1713,G1,0,1836,2.14,0.69,1.5,2
@@ -6761,6 +6859,8 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 19,2026-11-21,Joseph Lake,Mark Cooke,e1 mark cooke,1601,E1,0,1597,8.08,0.32999999999999996,12,2
 20,2026-11-22,Joseph Lake,Paul Thomas,w1 paul thomas,1427,W1,1,1610,8.65,0.5700000000000001,13,1
 21,2026-11-22,Joseph Lake,Mike Stannard,g1 mike stannard,1566,G1,1,1629,9.03,0.38,14,2
+22,2026-11-28,Joseph Lake,Miheli Gunarathne,NA,1704,ENG,0,1622,9.239999999999998,0.21000000000000002,14,2
+23,2026-11-28,Joseph Lake,Leon Kesiak,NA,1715,ENG,0,1616,9.44,0.2,14,1
 1,2026-03-23,Joseph Musto,Charlie Conings,d1 charlie conings,1350,D1,1,1413,0.57,0.57,1,1
 2,2026-06-29,Joseph Musto,Jesus Avendano,d1 jesus avendano,1310,D1,1,1424,1.2,0.63,2,1
 1,2026-09-21,Joseph Musto,James Moffat,d1 james moffat,1399,D1,0,1408,0.54,0.54,0,1
@@ -6903,7 +7003,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 6,2026-04-18,Jozef Othen,Aarush Ram,w1 aarush ram,1392,W1,0,1307,2.6,0.38,2.5,3
 7,2026-04-19,Jozef Othen,Zirui Xu,e1 zirui xu,1319,E1,0,1292,3.09,0.49,2.5,1
 8,2026-04-19,Jozef Othen,Anjani Shangalla,e1 anjani shangalla,1310,E1,1,1307,3.59,0.5,3.5,2
-3,2026-10-27,Jozef Othen,Emily Davies,d1 emily davies,1310,D1,1,1306,1.1300000000000001,0.5,1,1
+3,2026-10-27,Jozef Othen,Emily Davies,d1 emily davies,1310,D1,1,1306,1.13,0.5,1,1
 4,2026-11-17,Jozef Othen,Jack Allan,d1 jack allan,1450,D1,0,1297,1.44,0.31,1,1
 1,2026-01-27,Judd Chidwick,Rajani Prasath Udaya Shanker,NA,1811,ENG,1,1751,0.39,0.39,1,1
 2,2026-03-03,Judd Chidwick,Lynda Smith,g1 lynda smith,1919,G1,0,1744,0.65,0.26,1,1
@@ -7021,7 +7121,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 11,2026-10-12,Justin Morgans,Lef Zografos,e1 lef zografos,1820,E1,0.5,1797,6.58,0.45,7,1
 12,2026-10-14,Justin Morgans,Richard Larg,e1 richard larg,1557,E1,1,1803,7.37,0.7899999999999999,8,1
 13,2026-10-26,Justin Morgans,Robert Wallace,e1 robert wallace,1563,E1,0.5,1794,8.15,0.7799999999999999,8.5,1
-14,2026-10-28,Justin Morgans,Ivan De La Cruz,e1 ivan de la cruz,2133,E1,0,1791,8.27,0.12000000000000001,8.5,1
+14,2026-10-28,Justin Morgans,Ivan De La Cruz,e1 ivan de la cruz,2133,E1,0,1791,8.27,0.12,8.5,1
 15,2026-11-09,Justin Morgans,Shaun Jenkins,e1 shaun jenkins,1400,E1,1,1794,9.17,0.9,9.5,1
 16,2026-11-16,Justin Morgans,Andy Basford,e1 andy basford,1580,E1,0.5,1786,9.93,0.76,10,1
 17,2026-11-23,Justin Morgans,Ben Bickford,e1 ben bickford,1660,E1,0,1766,10.6,0.6699999999999999,10,1
@@ -7038,9 +7138,11 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 5,2026-10-10,Kai Palmer,Huw Holliday,d1 huw holliday,1367,D1,0,1373,2.22,0.4300000000000001,4,1
 6,2026-10-14,Kai Palmer,Aaron Davies,w1 aaron davies,1624,W1,1,1398,2.3699999999999997,0.15000000000000002,5,1
 7,2026-10-18,Kai Palmer,Rohan Powell,e1 rohan powell,1590,E1,0,1393,2.54,0.17,5,1
-8,2026-10-28,Kai Palmer,Ramesh Arjunan,w1 ramesh arjunan,1366,W1,0,1380,2.9699999999999998,0.43000000000000005,5,1
+8,2026-10-28,Kai Palmer,Ramesh Arjunan,w1 ramesh arjunan,1366,W1,0,1380,2.97,0.4300000000000001,5,1
 9,2026-11-05,Kai Palmer,Emyr-Wyn Francis,w1 emyr-wyn francis,1369,W1,0,1367,3.4,0.43000000000000005,5,1
 10,2026-11-13,Kai Palmer,Cory Workman,w1 cory workman,1352,W1,1,1384,3.8499999999999996,0.45,6,1
+11,2026-11-28,Kai Palmer,Shaheer Khorrum,NA,1569,ENG,0.5,1393,4.04,0.19,6.5,1
+12,2026-11-28,Kai Palmer,Torsten Ensor,NA,1511,ENG,0,1385,4.29,0.25,6.5,2
 1,2026-01-06,Kam Choo Yin,Paul Bridges,e1 paul bridges,1842,E1,0.5,1759,0.38,0.38,0.5,1
 2,2026-01-14,Kam Choo Yin,Piotr Graczyk,e1 piotr graczyk,1682,E1,0.5,1756,0.98,0.6,1,1
 3,2026-01-27,Kam Choo Yin,Lucas Zheng,e1 lucas zheng,1752,E1,0.5,1755,1.48,0.5,1.5,1
@@ -7149,8 +7251,8 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 1,2026-07-06,Kevin Heady,James Moffat,d1 james moffat,1399,D1,1,1724,0.8600000000000001,0.8600000000000001,1,1
 2,2026-09-07,Kevin Heady,Dragos Mihai-Pruna,d1 dragos mihai-pruna,1374,D1,1,1728,1.74,0.88,2,1
 3,2026-10-19,Kevin Heady,John Price,d1 john price,1568,D1,1,1737,2.4499999999999997,0.71,3,1
-6,2026-11-21,Kevin Heady,Liam Penny,e1 liam penny,1794,E1,0.5,1734,4.04,0.4,4.5,1
-7,2026-11-22,Kevin Heady,Andrew Smith,w1 andrew smith,1897,W1,0.5,1741,4.31,0.27,5,1
+6,2026-11-21,Kevin Heady,Liam Penny,e1 liam penny,1794,E1,0.5,1744,3.72,0.4,4.5,1
+7,2026-11-22,Kevin Heady,Andrew Smith,w1 andrew smith,1897,W1,0.5,1751,3.9899999999999998,0.27,5,1
 3,2026-01-21,Kevin Lambert,Mike Diamond,g1 mike diamond,1506,G1,0.5,1597,2.28,0.62,2.5,1
 4,2026-02-04,Kevin Lambert,Evan Morgan,g1 evan morgan,1394,G1,1,1605,3.04,0.76,3.5,1
 5,2026-02-18,Kevin Lambert,Lyn Holland,g1 lyn holland,1464,G1,1,1614,3.72,0.68,4.5,1
@@ -7540,6 +7642,10 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 8,2026-10-27,Liam Penny,Owen Tompkins Coll,e1 owen tompkins coll,1821,E1,1,1860,4.28,0.46,6.5,1
 9,2026-11-11,Liam Penny,Michael Arribas-Ayllon,e1 michael arribas-ayllon,1792,E1,0,1845,4.78,0.5,6.5,1
 10,2026-11-18,Liam Penny,Reuben Thomas-Davis,g1 reuben thomas-davis,1620,G1,1,1853,5.51,0.73,7.5,1
+11,2026-11-21,Liam Penny,Ian Eustis,w1 ian eustis,1822,W1,0.5,1855,5.970000000000001,0.46,8,1
+12,2026-11-21,Liam Penny,Kevin Heady,d1 kevin heady,1720,D1,0.5,1851,6.57,0.6,8.5,2
+13,2026-11-22,Liam Penny,John A Williams,g1 john a williams,1693,G1,1,1862,7.21,0.64,9.5,1
+14,2026-11-22,Liam Penny,Hywel Griffiths,w1 hywel griffiths,1897,W1,0,1852,7.57,0.36,9.5,2
 2,2026-01-06,Liam Powell-Jones,Bob Hurn,e1 bob hurn,1706,E1,1,1797,1.33,0.6,2,1
 3,2026-01-07,Liam Powell-Jones,Tomas Forsey,g1 tomas forsey,1684,G1,0.5,1793,1.96,0.63,2.5,1
 4,2026-01-12,Liam Powell-Jones,Jack Bull,g1 jack bull,1713,G1,1,1805,2.55,0.59,3.5,1
@@ -7594,6 +7700,10 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 9,2026-11-01,Liam Powell-Jones,Dale Westcott,w1 dale westcott,1903,W1,0,1895,5.13,0.52,4,1
 15,2026-11-04,Liam Powell-Jones,Steve Horrell,g1 steve horrell,1719,G1,1,1891,8.34,0.76,7,1
 16,2026-11-18,Liam Powell-Jones,Owain Davies,g1 owain davies,1893,G1,0.5,1891,8.88,0.54,7.5,1
+17,2026-11-21,Liam Powell-Jones,Syer Khizer Rizvi,e1 syer khizer rizvi,1857,E1,0,1879,9.47,0.59,7.5,1
+18,2026-11-21,Liam Powell-Jones,Gareth Harper,w1 gareth harper,1640,W1,1,1882,10.3,0.8300000000000001,8.5,2
+19,2026-11-22,Liam Powell-Jones,Ovidiu Pintea,NA,1783,W1,0,1869,10.99,0.69,8.5,1
+1,2026-11-24,Liam Richards,Stuart Thomas,w1 stuart thomas,1310,W1,1,1325,0.5,0.5,1,1
 1,2026-01-06,Llewelyn Gruffydd,Zirui Xu,e1 zirui xu,1319,E1,0.5,1325,0.51,0.51,0.5,1
 2,2026-01-13,Llewelyn Gruffydd,Danni Ramayead,e1 danni ramayead,1310,E1,0,1309,1.03,0.52,0.5,1
 3,2026-01-20,Llewelyn Gruffydd,Atharva Bhat,e1 atharva bhat,1310,E1,1,1323,1.55,0.52,1.5,1
@@ -7701,6 +7811,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 4,2026-09-28,Lucas James,Richard Batey,g1 richard batey,1881,G1,0.5,1800,2.5,0.39,2.5,1
 3,2026-10-06,Lucas James,Dave Turner,g1 dave turner,1926,G1,0,1798,2.11,0.32999999999999996,2,1
 5,2026-10-19,Lucas James,Zane Allford,g1 zane allford,1841,G1,1,1811,2.94,0.44,3.5,1
+6,2026-11-18,Lucas James,John Newcombe,g1 john newcombe,1635,G1,1,1817,3.66,0.72,4.5,1
 1,2026-01-10,Lucas Zheng,David R Rogers,NA,1815,ENG,0.5,1755,0.41,0.41,0.5,1
 2,2026-01-10,Lucas Zheng,Jon Tuson,d1 jon tuson,1811,D1,1,1772,0.83,0.42,1.5,2
 3,2026-01-10,Lucas Zheng,Dave Williams,g1 dave williams,1733,G1,0.5,1771,1.36,0.53,2,3
@@ -7803,6 +7914,11 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 40,2026-11-03,Lucas Zheng,Daniel Wilmot,e1 daniel wilmot,2039,E1,0,1589,17.66,0.13,13.5,1
 41,2026-11-11,Lucas Zheng,Jake Hurley,e1 jake hurley,1962,E1,0,1583,17.85,0.19,13.5,1
 42,2026-11-16,Lucas Zheng,Gareth Yeo,e1 gareth yeo,2068,E1,0,1579,17.97,0.12000000000000001,13.5,1
+43,2026-11-20,Lucas Zheng,Adam May,w1 adam may,1955,W1,0.5,1588,18.17,0.2,14,1
+44,2026-11-21,Lucas Zheng,Adam Woodruff,d1 adam woodruff,1987,D1,0,1583,18.34,0.17,14,1
+45,2026-11-21,Lucas Zheng,Danylo Shevchenko,e1 danylo shevchenko,1813,E1,0.5,1587,18.7,0.36,14.5,2
+46,2026-11-22,Lucas Zheng,Donovan Sipho,w1 donovan sipho,1802,W1,0,1576,19.08,0.38,14.5,1
+47,2026-11-22,Lucas Zheng,Duncan Williams,w1 duncan williams,1895,W1,0,1568,19.34,0.26,14.5,2
 1,2026-09-02,Luis Kutzborski,Bill Harle,e1 bill harle,1808,E1,0,1307,0.1,0.1,0,1
 5,2026-01-01,Luis Sanchez,Peter Finn,NA,2200,ENG,1,2085,2.81,0.34,3,1
 6,2026-01-01,Luis Sanchez,Elias Demac,NA,2230,NOR,0,2079,3.11,0.3,3,2
@@ -7961,7 +8077,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 12,2026-10-17,Malcolm Probert,Paul Brackner,NA,1631,ENG,1,1696,5.63,0.6599999999999999,4,2
 13,2026-10-18,Malcolm Probert,Ben Hughes,NA,1623,ENG,0.5,1691,6.3,0.6699999999999999,4.5,1
 14,2026-10-18,Malcolm Probert,Oleksii Novakov,NA,1697,ENG,1,1704,6.87,0.5700000000000001,5.5,2
-15,2026-10-28,Malcolm Probert,Steve Smith,w1 steve smith,1946,W1,0,1697,7.109999999999999,0.24000000000000002,5.5,1
+15,2026-10-28,Malcolm Probert,Steve Smith,w1 steve smith,1946,W1,0,1697,7.109999999999999,0.24,5.5,1
 16,2026-11-03,Malcolm Probert,Dale Westcott,w1 dale westcott,1903,W1,0,1688,7.4,0.29000000000000004,5.5,1
 17,2026-11-10,Malcolm Probert,Anthony Beck,w1 anthony beck,1715,W1,0,1672,7.94,0.54,5.5,1
 1,2026-04-03,Manoj Srivastava,Patrick Bourne,d1 patrick bourne,1833,D1,0,1307,0.1,0.1,0,1
@@ -8038,6 +8154,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 34,2026-10-23,Mark Adams,Lucas Zheng,e1 lucas zheng,1714,E1,1,1926,15.38,0.8,14,1
 26,2026-11-01,Mark Adams,James Tapp,e1 james tapp,2201,E1,0,1933,12.03,0.19,11,1
 35,2026-11-04,Mark Adams,Nigel Saunders,g1 nigel saunders,1926,G1,0.5,1925,15.92,0.54,14.5,1
+36,2026-11-18,Mark Adams,Jonathan Gilbert,g1 jonathan gilbert,2023,G1,0.5,1927,16.32,0.4,15,1
 1,2026-01-26,Mark Chinnick,Vincent Gardner,e1 vincent gardner,1310,E1,1,1569,0.81,0.81,1,1
 2,2026-02-09,Mark Chinnick,Tim Whitchurch,e1 tim whitchurch,1577,E1,1,1584,1.29,0.48,2,1
 3,2026-02-10,Mark Chinnick,James Williams,e1 james williams,1399,E1,0,1563,2.01,0.72,2,1
@@ -8088,6 +8205,10 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 11,2026-10-03,Mark Cooke,Scott Hammett,d1 scott hammett,1766,D1,0,1577,6.819999999999999,0.28,6,2
 12,2026-10-04,Mark Cooke,S Wyn Howells,e1 s wyn howells,1691,E1,1,1595,7.1899999999999995,0.37,7,1
 8,2026-10-12,Mark Cooke,John Smart,e1 john smart,1310,E1,1,1589,5.89,0.8400000000000001,5.5,1
+14,2026-11-21,Mark Cooke,Daarshik Haldar,d1 daarshik haldar,1384,D1,1,1619,8.42,0.7799999999999999,9,1
+15,2026-11-21,Mark Cooke,Joseph Lake,w1 joseph lake,1479,W1,1,1629,9.09,0.6699999999999999,10,2
+16,2026-11-22,Mark Cooke,Mike Stannard,g1 mike stannard,1566,G1,0.5,1627,9.639999999999999,0.55,10.5,1
+17,2026-11-22,Mark Cooke,Bob Hurn,e1 bob hurn,1637,E1,1,1644,10.09,0.45,11.5,2
 13,2026-11-23,Mark Cooke,Bob Hurn,e1 bob hurn,1637,E1,1,1612,7.64,0.45,8,1
 1,2026-10-06,Mark Emblem,Mike Stannard,g1 mike stannard,1566,G1,0,1476,0.39,0.39,0,1
 2,2026-10-12,Mark Emblem,Alex Stephens,g1 alex stephens,1310,G1,1,1484,1.13,0.74,1,1
@@ -8275,8 +8396,8 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 17,2026-11-20,Martin C Jones,Rishi Choudhuri,w1 rishi choudhuri,1602,W1,0,1858,10.88,0.8400000000000001,9.5,1
 18,2026-11-21,Martin C Jones,Paul Bevan,w1 paul bevan,1474,W1,1,1860,11.78,0.9,10.5,1
 19,2026-11-21,Martin C Jones,Syer Khizer Rizvi,e1 syer khizer rizvi,1857,E1,0,1849,12.32,0.54,10.5,2
-20,2026-11-22,Martin C Jones,Wahid Ahmed,NA,1,E1,0.5,1839,13.32,1,11,1
-21,2026-11-22,Martin C Jones,Gareth Harper,w1 gareth harper,1640,W1,0.5,1833,14.12,0.8,11.5,2
+20,2026-11-22,Martin C Jones,Wahid Ahmed,e1 wahid ahmed,1591,E1,0.5,1842,13.16,0.8400000000000001,11,1
+21,2026-11-22,Martin C Jones,Gareth Harper,w1 gareth harper,1640,W1,0.5,1836,13.96,0.8,11.5,2
 1,2026-01-05,Martin Ilett,Nadi Grewal,e1 nadi grewal,1393,E1,0.5,1585,0.76,0.76,0.5,1
 2,2026-01-19,Martin Ilett,Tom Ferries,e1 tom ferries,1310,E1,1,1590,1.6,0.84,1.5,1
 3,2026-02-09,Martin Ilett,Callum Williams,e1 callum williams,1375,E1,1,1597,2.38,0.78,2.5,1
@@ -8348,6 +8469,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 6,2026-09-09,Mateusz Gibiec,Jack Bull,g1 jack bull,1730,G1,1,1846,3.83,0.6599999999999999,4,1
 7,2026-09-23,Mateusz Gibiec,John A Williams,g1 john a williams,1693,G1,1,1852,4.53,0.7,5,1
 8,2026-10-07,Mateusz Gibiec,William Phillips,g1 william phillips,1822,G1,0.5,1852,5.06,0.53,5.5,1
+9,2026-11-18,Mateusz Gibiec,Alan Keene,g1 alan keene,1882,G1,0,1843,5.5,0.44,5.5,1
 1,2026-02-11,Mateusz Graczyk,Zack Wilkins,e1 zack wilkins,1643,E1,0,1418,0.22,0.22,0,1
 2,2026-05-26,Mateusz Graczyk,Archie Jones,e1 archie jones,1626,E1,0,1411,0.46,0.24,0,1
 1,2026-07-02,Matt Greener,Gwyn Evans,d1 gwyn evans,1532,D1,1,1516,0.45,0.45,1,1
@@ -8369,7 +8491,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 3,2026-10-10,Matteo Bonifacio,Alfred Lomas,d1 alfred lomas,1390,D1,0,1298,1.39,0.39,1,1
 4,2026-10-18,Matteo Bonifacio,Toby Reckless,e1 toby reckless,1406,E1,0,1287,1.76,0.37,1,1
 5,2026-10-20,Matteo Bonifacio,Matthew Jones,w1 matthew jones,1310,W1,0,1272,2.26,0.5,1,1
-6,2026-10-28,Matteo Bonifacio,Tallha Khunnam,w1 tallha khunnam,1310,W1,1,1287,2.7600000000000002,0.5,2,1
+6,2026-10-28,Matteo Bonifacio,Tallha Khunnam,w1 tallha khunnam,1310,W1,1,1287,2.76,0.5,2,1
 7,2026-11-13,Matteo Bonifacio,Angel Bithell,w1 angel bithell,1373,W1,0,1275,3.17,0.41000000000000003,2,1
 1,2026-02-15,Matteo Favoni,Joe Fathallah,e1 joe fathallah,2059,E1,0.5,2066,0.51,0.51,0.5,1
 2,2026-05-10,Matteo Favoni,Tim Kett,e1 tim kett,2220,E1,0,2060,0.8,0.29,0.5,1
@@ -8416,7 +8538,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 2,2026-09-29,Matthew Davies,James Choung,e1 james choung,1653,E1,0.5,1975,1.66,0.8700000000000001,1.5,1
 3,2026-10-07,Matthew Davies,Piotr Graczyk,e1 piotr graczyk,1718,E1,1,1979,2.48,0.8200000000000001,2.5,1
 4,2026-10-12,Matthew Davies,Sergio Esteves,e1 sergio esteves,1825,E1,0.5,1974,3.19,0.71,3,1
-5,2026-10-28,Matthew Davies,Stefan Le Roy,e1 stefan le roy,1781,E1,1,1979,3.9499999999999997,0.76,4,1
+5,2026-10-28,Matthew Davies,Stefan Le Roy,e1 stefan le roy,1781,E1,1,1979,3.95,0.76,4,1
 6,2026-11-09,Matthew Davies,Gavin Jones,e1 gavin jones,1809,E1,1,1985,4.68,0.73,5,1
 1,2026-02-23,Matthew Davies (2PR),Wayne Olsen,e1 wayne olsen,1502,E1,1,1419,0.36,0.36,1,1
 1,2026-01-08,Matthew Fox,Gregory Barker,n1 gregory barker,1742,N1,0,1764,0.56,0.56,0,1
@@ -8427,7 +8549,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 1,2026-09-15,Matthew Jones,Cory Workman,w1 cory workman,1352,W1,0,1297,0.44,0.44,0,1
 2,2026-09-29,Matthew Jones,Dafydd Davies,w1 dafydd davies,1310,W1,0,1282,0.94,0.5,0,1
 3,2026-10-20,Matthew Jones,Matteo Bonifacio,w1 matteo bonifacio,1310,W1,1,1297,1.44,0.5,1,1
-4,2026-11-04,Matthew Jones,Elijah Di Battista,w1 elijah di battista,1310,W1,0,1282,1.94,0.5,1,1
+4,2026-11-04,Matthew Jones,Elijah Di Battista,w1 elijah di battista,1310,W1,0,1293,1.57,0.5,1,1
 1,2026-01-05,Matthew Lunnon,Mark Cooke,e1 mark cooke,1658,E1,0.5,1714,0.58,0.58,0.5,1
 2,2026-02-16,Matthew Lunnon,Roy Thomas,e1 roy thomas,1747,E1,0,1700,1.04,0.46,0.5,1
 3,2026-03-10,Matthew Lunnon,Anthony Williams,e1 anthony williams,1468,E1,1,1706,1.85,0.81,1.5,1
@@ -8536,7 +8658,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 10,2026-04-08,Micah Matheson,Noah Pynn,g1 noah pynn,1310,G1,1,1478,3.04,0.57,7,1
 1,2026-09-16,Micah Matheson,Alex Stephens,g1 alex stephens,1310,G1,0,1456,0.72,0.72,0,1
 2,2026-09-28,Micah Matheson,Ron Williams,g1 ron williams,1604,G1,0,1446,1.05,0.32999999999999996,0,1
-3,2026-10-28,Micah Matheson,Robert Palser,g1 robert palser,1592,G1,0.5,1451,1.3900000000000001,0.33999999999999997,0.5,1
+3,2026-10-28,Micah Matheson,Robert Palser,g1 robert palser,1592,G1,0.5,1451,1.39,0.33999999999999997,0.5,1
 1,2026-01-13,Michael Arribas-Ayllon,Russell Dodington,e1 russell dodington,1814,E1,1,1846,0.53,0.53,1,1
 2,2026-01-28,Michael Arribas-Ayllon,Jai Hrithvik Adithya Are,e1 jai hrithvik adithya are,1710,E1,0.5,1843,1.21,0.68,1.5,1
 3,2026-02-02,Michael Arribas-Ayllon,Sergio Esteves,e1 sergio esteves,1829,E1,1,1853,1.72,0.51,2.5,1
@@ -8750,6 +8872,10 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 8,2026-10-14,Mike Stannard,Savelii Turchenko,g1 savelii turchenko,1310,G1,1,1488,5.6,0.81,3,1
 9,2026-10-20,Mike Stannard,Paul Scott,g1 paul scott,1716,G1,1,1509,5.9,0.3,4,1
 16,2026-11-11,Mike Stannard,Reuben Thomas-Davis,g1 reuben thomas-davis,1620,G1,0,1490,8.53,0.42000000000000004,6,1
+17,2026-11-21,Mike Stannard,Ella Green,g1 ella green,1607,G1,1,1507,8.97,0.44,7,2
+18,2026-11-21,Mike Stannard,Md Rahim Uddin Raju,NA,1400,FIDE,1,1515,9.69,0.72,8,1
+19,2026-11-22,Mike Stannard,Mark Cooke,e1 mark cooke,1601,E1,0.5,1517,10.139999999999999,0.45,8.5,1
+20,2026-11-22,Mike Stannard,Joseph Lake,w1 joseph lake,1479,W1,0,1498,10.76,0.62,8.5,2
 1,2026-01-02,Mike White,Kieran Judge,e1 kieran judge,1393,E1,0,1383,0.51,0.51,0,1
 2,2026-01-14,Mike White,Matvei Bagno,e1 matvei bagno,1374,E1,1,1397,1.04,0.53,1,1
 3,2026-01-26,Mike White,Nadi Grewal,e1 nadi grewal,1393,E1,0.5,1397,1.55,0.51,1.5,1
@@ -9010,7 +9136,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 1,2026-07-02,Osian Griffiths,Peter Clarke,d1 peter clarke,1350,D1,0,1297,0.44,0.44,0,1
 2,2026-10-10,Osian Griffiths,Suki Rose Heulwen,NA,1,D1,1,1297,1.44,1,1,1
 3,2026-10-18,Osian Griffiths,Yimo Liu,e1 yimo liu,1472,E1,0,1288,1.72,0.28,1,1
-4,2026-10-27,Osian Griffiths,Luca Davies,d1 luca davies,1350,D1,1,1320,1.6600000000000001,0.44,2,1
+4,2026-10-27,Osian Griffiths,Luca Davies,d1 luca davies,1350,D1,1,1320,1.66,0.44,2,1
 5,2026-11-17,Osian Griffiths,George Walters,d1 george walters,1400,D1,0,1309,2.03,0.37,2,1
 1,2026-01-28,Osian Holgate,Richard Swales,e1 richard swales,1344,E1,0,1306,0.47,0.47,0,1
 2,2026-02-04,Osian Holgate,Evan Daniels,e1 evan daniels,1339,E1,1,1322,0.94,0.47,1,1
@@ -9195,12 +9321,12 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 9,2026-10-14,Paul Bevan,Steve Edwards,w1 steve edwards,1591,W1,0,1411,3.11,0.33999999999999997,1,1
 10,2026-10-26,Paul Bevan,Robert Narayan-Taylor,d1 robert narayan-taylor,1575,D1,0,1400,3.47,0.36,1,1
 11,2026-10-28,Paul Bevan,Simon Browning,w1 simon browning,1310,W1,0,1378,4.1899999999999995,0.72,1,1
-12,2026-11-04,Paul Bevan,Samuel Lee,w1 samuel lee,1500,W1,0,1365,4.6499999999999995,0.46,1,1
-13,2026-11-18,Paul Bevan,Nithan Krish,w1 nithan krish,1500,W1,1,1381,5.109999999999999,0.46,2,1
-14,2026-11-20,Paul Bevan,Andrew Smith,w1 andrew smith,1897,W1,0,1378,5.21,0.1,2,1
-15,2026-11-21,Paul Bevan,Martin C Jones,d1 martin c jones,1885,D1,0,1375,5.31,0.1,2,1
-16,2026-11-21,Paul Bevan,John A Williams,g1 john a williams,1693,G1,0,1368,5.53,0.22,2,2
-17,2026-11-22,Paul Bevan,Andrew Powell,w1 andrew powell,1579,W1,0,1357,5.88,0.35,2,1
+12,2026-11-04,Paul Bevan,Samuel Lee,w1 samuel lee,1764,W1,0,1374,4.35,0.16,1,1
+13,2026-11-18,Paul Bevan,Nithan Krish,w1 nithan krish,1500,W1,1,1390,4.81,0.46,2,1
+14,2026-11-20,Paul Bevan,Andrew Smith,w1 andrew smith,1897,W1,0,1387,4.91,0.1,2,1
+15,2026-11-21,Paul Bevan,Martin C Jones,d1 martin c jones,1885,D1,0,1384,5.01,0.1,2,1
+16,2026-11-21,Paul Bevan,John A Williams,g1 john a williams,1693,G1,0,1377,5.23,0.22,2,2
+17,2026-11-22,Paul Bevan,Andrew Powell,w1 andrew powell,1579,W1,0,1367,5.58,0.35,2,1
 1,2026-01-06,Paul Bridges,Kam Choo Yin,e1 kam choo yin,1755,E1,0.5,1840,0.62,0.62,0.5,1
 2,2026-02-10,Paul Bridges,Ken Hannah,e1 ken hannah,1705,E1,1,1846,1.31,0.69,1.5,1
 3,2026-03-02,Paul Bridges,Dave Parsons,e1 dave parsons,1791,E1,0.5,1844,1.88,0.57,2,1
@@ -9251,7 +9377,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 2,2026-03-25,Paul Mills,Robert Palser,g1 robert palser,1604,G1,0.5,1644,1.22,0.57,1,1
 1,2026-10-14,Paul Mills,Kevin Lambert,g1 kevin lambert,1610,G1,0,1628,0.55,0.55,0,1
 2,2026-10-21,Paul Mills,Ben Richards,g1 ben richards,1615,G1,0.5,1626,1.09,0.54,0.5,1
-3,2026-10-28,Paul Mills,Ben Richards,g1 ben richards,1615,G1,0,1610,1.6300000000000001,0.54,0.5,1
+3,2026-10-28,Paul Mills,Ben Richards,g1 ben richards,1615,G1,0,1610,1.63,0.54,0.5,1
 4,2026-11-04,Paul Mills,Chris Dixon,g1 chris dixon,1837,G1,0,1603,1.8800000000000001,0.25,0.5,1
 1,2026-09-18,Paul O'Gara,Ashviga Pugalnanthy,w1 ashviga pugalnanthy,1310,W1,0,1295,0.5,0.5,0,1
 2,2026-09-30,Paul O'Gara,Stuart Thomas,w1 stuart thomas,1310,W1,0,1280,1,0.5,0,1
@@ -9305,6 +9431,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 2,2026-09-16,Paul Scott,John Newcombe,g1 john newcombe,1635,G1,1,1721,0.81,0.61,1,1
 3,2026-10-20,Paul Scott,Mike Stannard,g1 mike stannard,1566,G1,0,1700,1.51,0.7,1,1
 4,2026-11-04,Paul Scott,Joseph Addis,g1 joseph addis,1923,G1,0.5,1708,1.74,0.23,1.5,1
+5,2026-11-25,Paul Scott,Ben Tucker,g1 ben tucker,1538,G1,1,1716,2.48,0.74,2.5,1
 1,2026-01-07,Paul Stonhold,Daarshik Haldar,d1 daarshik haldar,1344,D1,1,1509,0.71,0.71,1,1
 2,2026-01-28,Paul Stonhold,Gethin Brown,d1 gethin brown,1468,D1,1,1522,1.26,0.55,2,1
 3,2026-02-04,Paul Stonhold,Gwyn Evans,d1 gwyn evans,1538,D1,1,1539,1.71,0.45,3,1
@@ -9317,14 +9444,14 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 5,2026-04-22,Paul Thomas,Greg Goold,w1 greg goold,1428,W1,0,1427,2.77,0.47,3.5,1
 1,2026-10-14,Paul Thomas,Spencer Ripley,w1 spencer ripley,1435,W1,0.5,1427,0.49,0.49,0.5,1
 2,2026-10-26,Paul Thomas,Jack Poole,d1 jack poole,1390,D1,0,1411,1.04,0.55,0.5,1
-3,2026-11-18,Paul Thomas,Serdar Gurdas,w1 serdar gurdas,1400,W1,1,1425,1.58,0.54,1.5,1
-4,2026-11-20,Paul Thomas,Jonathan Edwards,e1 jonathan edwards,1441,E1,0,1410,2.06,0.48000000000000004,1.5,1
-5,2026-11-21,Paul Thomas,Tony Goodchild,w1 tony goodchild,1537,W1,0,1400,2.4099999999999997,0.35,1.5,1
-6,2026-11-21,Paul Thomas,Daarshik Haldar,d1 daarshik haldar,1384,D1,1,1413,2.9699999999999998,0.56,2.5,2
-7,2026-11-22,Paul Thomas,Joseph Lake,w1 joseph lake,1479,W1,0,1400,3.4,0.43000000000000005,2.5,1
-8,2026-11-22,Paul Thomas,Ethan Tirukoti,w1 ethan tirukoti,1310,W1,1,1410,4.06,0.6599999999999999,3.5,2
-9,2026-11-24,Paul Thomas,James Vincent,w1 james vincent,1325,W1,1,1421,4.7,0.64,4.5,1
-10,2026-11-25,Paul Thomas,Oliver Lake,w1 oliver lake,1310,W1,1,1431,5.359999999999999,0.6599999999999999,5.5,1
+3,2026-11-18,Paul Thomas,Serdar Gurdas,w1 serdar gurdas,1468,W1,1,1428,1.48,0.44,1.5,1
+4,2026-11-20,Paul Thomas,Jonathan Edwards,e1 jonathan edwards,1441,E1,0,1413,1.96,0.48000000000000004,1.5,1
+5,2026-11-21,Paul Thomas,Tony Goodchild,w1 tony goodchild,1537,W1,0,1403,2.3099999999999996,0.35,1.5,1
+6,2026-11-21,Paul Thomas,Daarshik Haldar,d1 daarshik haldar,1384,D1,1,1416,2.8699999999999997,0.56,2.5,2
+7,2026-11-22,Paul Thomas,Joseph Lake,w1 joseph lake,1479,W1,0,1403,3.3,0.43000000000000005,2.5,1
+8,2026-11-22,Paul Thomas,Ethan Tirukoti,w1 ethan tirukoti,1310,W1,1,1413,3.96,0.6599999999999999,3.5,2
+9,2026-11-24,Paul Thomas,James Vincent,w1 james vincent,1310,W1,1,1423,4.619999999999999,0.6599999999999999,4.5,1
+10,2026-11-25,Paul Thomas,Oliver Lake,w1 oliver lake,1310,W1,1,1433,5.28,0.6599999999999999,5.5,1
 1,2026-01-10,Pete Heaven,Szymon Pozimski,NA,2107,ENG,0,2117,0.53,0.53,0,1
 2,2026-01-11,Pete Heaven,Maxim Dunn,NA,2144,ENG,1,2128,1.01,0.48,1,1
 3,2026-02-03,Pete Heaven,Anezka Vlkova,e1 anezka vlkova,2012,E1,1,2135,1.67,0.66,2,1
@@ -9377,7 +9504,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 1,2026-09-15,Peter Ellis,Steve Davies,w1 steve davies,1310,W1,1,1498,0.74,0.74,1,1
 2,2026-10-20,Peter Ellis,Stewart Ayers,w1 stewart ayers,1559,W1,0,1486,1.14,0.4,1,1
 3,2026-11-04,Peter Ellis,Sree Pranita,w1 sree pranita,1310,W1,1,1494,1.8800000000000001,0.74,2,1
-4,2026-11-17,Peter Ellis,Dafydd Davies,w1 dafydd davies,1310,W1,0,1472,2.62,0.74,2,1
+4,2026-11-17,Peter Ellis,Dafydd Davies,w1 dafydd davies,1639,W1,0,1485,2.18,0.3,2,1
 1,2026-01-27,Peter Evans,Gwyn Evans,d1 gwyn evans,1538,D1,0,1586,0.59,0.59,0,1
 2,2026-06-13,Peter Evans,Bronwen Tuson,d1 bronwen tuson,1533,D1,1,1598,1.19,0.6,1,1
 1,2026-09-07,Peter Evans,Robert Bradley,w1 robert bradley,1606,W1,0,1583,0.49,0.49,0,1
@@ -9411,6 +9538,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 15,2026-10-03,Peter Kirby,James Tapp,e1 james tapp,2201,E1,0.5,1971,7.3,0.2,8,3
 5,2026-10-06,Peter Kirby,Jonathan Gilbert,g1 jonathan gilbert,2023,G1,0.5,1975,3.12,0.41,4,1
 7,2026-10-19,Peter Kirby,Lee Davis,g1 lee davis,1917,G1,0.5,1974,4.18,0.56,5,1
+15,2026-11-18,Peter Kirby,Steve Horrell,g1 steve horrell,1719,G1,1,1969,7.9,0.8,8.5,1
 1,2026-01-05,Peter Merrifield,David J Howes,NA,1654,ENG,0.5,1422,0.2,0.2,0.5,1
 2,2026-01-12,Peter Merrifield,Pavan Kumar Kota,NA,1721,ENG,0,1418,0.35,0.15,0.5,1
 3,2026-01-19,Peter Merrifield,Oscar Marsden,NA,1614,ENG,0,1410,0.59,0.24,0.5,1
@@ -9624,13 +9752,13 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 12,2026-11-25,Piotr Graczyk,Derek Jones,e1 derek jones,1945,E1,0,1746,5.56,0.21000000000000002,6.5,1
 1,2026-10-09,Pugalnanthy Amirthalingam,Tomi Ogden,w1 tomi ogden,1310,W1,1,1325,0.5,0.5,1,1
 2,2026-10-13,Pugalnanthy Amirthalingam,Virat Nagari,w1 virat nagari,1345,W1,1,1342,0.95,0.45,2,1
-3,2026-10-27,Pugalnanthy Amirthalingam,Jakob Josh-Wright,w1 jakob josh-wright,1357,W1,1,1359,1.3800000000000001,0.43000000000000005,3,1
-4,2026-10-30,Pugalnanthy Amirthalingam,Advik Samiaiya,w1 advik samiaiya,1485,W1,1,1380,1.6500000000000001,0.27,4,1
-5,2026-11-03,Pugalnanthy Amirthalingam,Aarush Ram,w1 aarush ram,1384,W1,1,1399,2.05,0.4,5,1
-6,2026-11-20,Pugalnanthy Amirthalingam,Anievv Pirashanth,e1 anievv pirashanth,1495,E1,1,1421,2.3099999999999996,0.26,6,1
-7,2026-11-21,Pugalnanthy Amirthalingam,Robert Narayan-Taylor,d1 robert narayan-taylor,1575,D1,1,1446,2.4899999999999998,0.18,7,1
-8,2026-11-22,Pugalnanthy Amirthalingam,Rohan Powell,e1 rohan powell,1590,E1,0,1441,2.66,0.17,7,1
-9,2026-11-22,Pugalnanthy Amirthalingam,Tony Goodchild,w1 tony goodchild,1537,W1,0,1434,2.8699999999999997,0.21000000000000002,7,2
+3,2026-10-27,Pugalnanthy Amirthalingam,Jakob Josh-Wright,w1 jakob josh-wright,1357,W1,1,1359,1.38,0.4300000000000001,3,1
+4,2026-10-30,Pugalnanthy Amirthalingam,Advik Samiaiya,w1 advik samiaiya,1485,W1,1,1704,3.4099999999999997,0.76,4,1
+5,2026-11-03,Pugalnanthy Amirthalingam,Aarush Ram,w1 aarush ram,1384,W1,1,1708,4.26,0.8500000000000001,5,1
+6,2026-11-20,Pugalnanthy Amirthalingam,Anievv Pirashanth,e1 anievv pirashanth,1495,E1,1,1716,5.01,0.75,6,1
+7,2026-11-21,Pugalnanthy Amirthalingam,Robert Narayan-Taylor,d1 robert narayan-taylor,1575,D1,1,1726,5.659999999999999,0.65,7,1
+8,2026-11-22,Pugalnanthy Amirthalingam,Rohan Powell,e1 rohan powell,1590,E1,0,1707,6.29,0.63,7,1
+9,2026-11-22,Pugalnanthy Amirthalingam,Tony Goodchild,w1 tony goodchild,1537,W1,0,1686,6.99,0.7,7,2
 1,2026-01-13,R Gareth Williams,Colin Bloodworth,d1 colin bloodworth,1659,D1,1,1798,0.68,0.68,1,1
 2,2026-02-02,R Gareth Williams,Ian Hayes,d1 ian hayes,1780,D1,1,1812,1.19,0.51,2,1
 3,2026-03-02,R Gareth Williams,Sam Rummery,d1 sam rummery,1666,D1,1,1822,1.86,0.67,3,1
@@ -9702,8 +9830,8 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 1,2026-09-23,Ramesh Arjunan,James Vincent,w1 james vincent,1325,W1,1,1379,0.56,0.56,1,1
 2,2026-10-07,Ramesh Arjunan,Erik Elgersma,w1 erik elgersma,1328,W1,1,1393,1.11,0.55,2,1
 3,2026-10-28,Ramesh Arjunan,Kai Palmer,w1 kai palmer,1320,W1,1,1406,1.6800000000000002,0.5700000000000001,3,1
-4,2026-11-04,Ramesh Arjunan,A Mark Thomas,w1 a mark thomas,1450,W1,1,1424,2.06,0.38,4,1
-5,2026-11-18,Ramesh Arjunan,Felix Grove,w1 felix grove,1310,W1,0,1407,2.64,0.58,4,1
+4,2026-11-04,Ramesh Arjunan,A Mark Thomas,w1 a mark thomas,1450,W1,1,1424,2.08,0.38,4,1
+5,2026-11-18,Ramesh Arjunan,Felix Grove,w1 felix grove,1310,W1,0,1406,2.66,0.58,4,1
 1,2026-10-26,Ray Greenwood,Rhys Sommerville,d1 rhys sommerville,1487,D1,1,1550,0.5700000000000001,0.5700000000000001,1,1
 2,2026-11-17,Ray Greenwood,Sam Rawlinson,d1 sam rawlinson,1487,D1,0,1533,1.1400000000000001,0.5700000000000001,1,1
 1,2026-01-20,Ray J Holland,Michael McDonagh,NA,2063,ENG,0,1881,0.27,0.27,0,1
@@ -9754,9 +9882,11 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 1,2026-09-16,Reuben Thomas-Davis,Elijah Daniel,g1 elijah daniel,1527,G1,0.5,1616,0.63,0.63,0.5,1
 2,2026-09-23,Reuben Thomas-Davis,Patrick Bourne,g1 patrick bourne,1731,G1,0,1606,0.98,0.35,0.5,1
 3,2026-10-19,Reuben Thomas-Davis,Jack Bull,g1 jack bull,1730,G1,0,1595,1.33,0.35,0.5,1
-4,2026-10-28,Reuben Thomas-Davis,Andrew Balfe,g1 andrew balfe,1640,G1,1,1611,1.8,0.47000000000000003,1.5,1
-5,2026-11-01,Reuben Thomas-Davis,Andrew Smith,w1 andrew smith,1897,W1,0.5,1621,1.97,0.17,2,1
-6,2026-11-11,Reuben Thomas-Davis,Mike Stannard,g1 mike stannard,1566,G1,1,1634,2.55,0.58,3,1
+4,2026-10-28,Reuben Thomas-Davis,Andrew Balfe,g1 andrew balfe,1640,G1,1,1611,1.8,0.47,1.5,1
+6,2026-11-01,Reuben Thomas-Davis,Andrew Smith,w1 andrew smith,1897,W1,0.5,1633,2.57,0.17,3,1
+7,2026-11-11,Reuben Thomas-Davis,Mike Stannard,g1 mike stannard,1566,G1,1,1646,3.15,0.58,4,1
+8,2026-11-18,Reuben Thomas-Davis,Liam Penny,NA,1,G1,0,1616,4.1499999999999995,1,4,1
+9,2026-11-24,Reuben Thomas-Davis,Jacob Parr,g1 jacob parr,1513,G1,1,1626,4.8,0.65,5,1
 1,2026-01-06,Rhys Davies,Tim Whitchurch,e1 tim whitchurch,1577,E1,0,1390,0.26,0.26,0,1
 2,2026-01-20,Rhys Davies,John Callan,e1 john callan,1500,E1,1,1409,0.62,0.36,1,1
 3,2026-02-09,Rhys Davies,Richard Larg,e1 richard larg,1569,E1,0.5,1416,0.89,0.27,1.5,1
@@ -9799,6 +9929,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 2,2026-09-28,Richard Batey,Lucas James,g1 lucas james,1800,G1,0.5,1873,1.41,0.61,1,1
 3,2026-10-21,Richard Batey,Andrew Owen,g1 andrew owen,1881,G1,0.5,1873,1.91,0.5,1.5,1
 4,2026-11-04,Richard Batey,Zane Allford,g1 zane allford,1841,G1,0.5,1871,2.4699999999999998,0.56,2,1
+5,2026-11-18,Richard Batey,Steve Williams (Cwm),g1 steve williams (cwm),1854,G1,1,1881,3.01,0.54,3,1
 1,2026-01-06,Richard Dineley,Roger Winterburn,n1 roger winterburn,1829,N1,1,2318,0.9,0.9,1,1
 2,2026-01-14,Richard Dineley,Tanmay Madhusudhan,n1 tanmay madhusudhan,1785,N1,1,2319,1.8,0.9,2,1
 3,2026-01-27,Richard Dineley,Chris Doran,NA,2026,ENG,0.5,2316,2.64,0.84,2.5,1
@@ -9868,6 +9999,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 1,2026-09-09,Richard Miles,Patrick Bourne,g1 patrick bourne,1731,G1,0.5,1958,0.7899999999999999,0.7899999999999999,0.5,1
 2,2026-10-07,Richard Miles,Steve Horrell,g1 steve horrell,1719,G1,0,1942,1.59,0.8,0.5,1
 3,2026-11-03,Richard Miles,Dave Williams,g1 dave williams,1845,G1,0.5,1939,2.25,0.6599999999999999,1,1
+4,2026-11-18,Richard Miles,Joseph Addis,g1 joseph addis,1923,G1,0.5,1938,2.8099999999999996,0.56,1.5,1
 1,2026-09-16,Richard Owens,Richard Doble,n1 richard doble,1747,N1,0.5,1817,0.6,0.6,0.5,1
 1,2026-01-28,Richard Salkilld,Sulaiman Khawaja,w1 sulaiman khawaja,1676,W1,0,1307,0.11,0.11,0,1
 2,2026-02-04,Richard Salkilld,Spencer Ripley,w1 spencer ripley,1407,W1,0,1296,0.47,0.36,0,1
@@ -9925,7 +10057,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 12,2026-06-09,Riley Fitzpatrick,Jakob Josh-Wright,w1 jakob josh-wright,1310,W1,1,1365,5.31,0.63,4,1
 13,2026-06-13,Riley Fitzpatrick,Mark Perrella,d1 mark perrella,1500,D1,0.5,1369,5.68,0.37,4.5,1
 1,2026-10-20,Riley Fitzpatrick,Tomi Ogden,w1 tomi ogden,1310,W1,1,1381,0.58,0.58,1,1
-2,2026-10-28,Riley Fitzpatrick,Taeyab Khunnam,w1 taeyab khunnam,1310,W1,1,1394,1.1600000000000001,0.58,2,1
+2,2026-10-28,Riley Fitzpatrick,Taeyab Khunnam,w1 taeyab khunnam,1310,W1,1,1394,1.16,0.58,2,1
 3,2026-11-13,Riley Fitzpatrick,John Ward,w1 john ward,1382,W1,1,1410,1.6400000000000001,0.48000000000000004,3,1
 4,2026-11-20,Riley Fitzpatrick,Robert Narayan-Taylor,d1 robert narayan-taylor,1575,D1,0,1402,1.87,0.23,3,1
 5,2026-11-21,Riley Fitzpatrick,Spencer Ripley,w1 spencer ripley,1435,W1,0,1390,2.2800000000000002,0.41000000000000003,3,1
@@ -10025,8 +10157,8 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 21,2026-11-21,Robert Bradley,Ethan Tirukoti,w1 ethan tirukoti,1310,W1,1,1555,8.68,0.8500000000000001,7,1
 22,2026-11-21,Robert Bradley,Vlad Pintea,w1 vlad pintea,1693,W1,0,1544,9.06,0.38,7,2
 23,2026-11-22,Robert Bradley,Jonathan Edwards,e1 jonathan edwards,1441,E1,1,1552,9.78,0.72,8,1
-24,2026-11-22,Robert Bradley,Samuel Lee,w1 samuel lee,1500,W1,0,1533,10.43,0.65,8,2
-25,2026-11-25,Robert Bradley,Carl Halpin,w1 carl halpin,1634,W1,0.5,1534,10.89,0.46,8.5,1
+24,2026-11-22,Robert Bradley,Samuel Lee,w1 samuel lee,1764,W1,0,1544,10.07,0.29000000000000004,8,2
+25,2026-11-25,Robert Bradley,Carl Halpin,w1 carl halpin,1634,W1,0.5,1545,10.53,0.46,8.5,1
 1,2026-01-03,Robert G Clark,Sylvan Clarke,NA,1630,ENG,1,1985,0.88,0.88,1,1
 2,2026-01-03,Robert G Clark,Charlie Wainwright,NA,2020,ENG,0,1976,1.33,0.45,1,2
 3,2026-01-03,Robert G Clark,Matthew Grimley,NA,1921,ENG,0.5,1975,1.92,0.59,1.5,3
@@ -10096,9 +10228,9 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 5,2026-11-03,Robert Narayan-Taylor,Colin Bloodworth,d1 colin bloodworth,1619,D1,0.5,1582,3.2600000000000002,0.44,3.5,1
 6,2026-11-20,Robert Narayan-Taylor,Riley Fitzpatrick,w1 riley fitzpatrick,1369,W1,1,1589,4.03,0.77,4.5,1
 7,2026-11-21,Robert Narayan-Taylor,Vlad Pintea,w1 vlad pintea,1693,W1,0,1579,4.37,0.33999999999999997,4.5,1
-8,2026-11-21,Robert Narayan-Taylor,Pugalnanthy Amirthalingam,w1 pugalnanthy amirthalingam,1310,W1,0,1554,5.1899999999999995,0.8200000000000001,4.5,2
-9,2026-11-22,Robert Narayan-Taylor,Glyn Hill,w1 glyn hill,1574,W1,1,1569,5.6899999999999995,0.5,5.5,1
-10,2026-11-22,Robert Narayan-Taylor,Serdar Gurdas,w1 serdar gurdas,1400,W1,0.5,1562,6.42,0.73,6,2
+8,2026-11-21,Robert Narayan-Taylor,Pugalnanthy Amirthalingam,w1 pugalnanthy amirthalingam,1686,W1,0,1569,4.72,0.35,4.5,2
+9,2026-11-22,Robert Narayan-Taylor,Glyn Hill,w1 glyn hill,1574,W1,1,1584,5.22,0.5,5.5,1
+10,2026-11-22,Robert Narayan-Taylor,Serdar Gurdas,w1 serdar gurdas,1468,W1,0.5,1579,5.87,0.65,6,2
 2,2026-01-06,Robert Palser,Joshua Colcombe,g1 joshua colcombe,1458,G1,1,1605,0.97,0.7,1,1
 3,2026-01-28,Robert Palser,Yoganand Kumar Kunche,g1 yoganand kumar kunche,2137,G1,0,1602,1.07,0.1,1,1
 4,2026-02-25,Robert Palser,Andrew Balfe,g1 andrew balfe,1669,G1,0,1590,1.48,0.41,1,1
@@ -10120,6 +10252,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 15,2026-10-28,Robert Palser,Micah Matheson,g1 micah matheson,1478,G1,0.5,1458,8.98,0.6599999999999999,4.5,1
 16,2026-11-01,Robert Palser,Rishi Choudhuri,w1 rishi choudhuri,1602,W1,0,1443,9.47,0.49,4.5,1
 17,2026-11-09,Robert Palser,Mark Emblem,g1 mark emblem,1488,G1,1,1454,10.12,0.65,5.5,1
+18,2026-11-18,Robert Palser,S Wyn Howells,e1 s wyn howells,1691,E1,0,1443,10.48,0.36,5.5,1
 1,2026-01-20,Robert Wallace,Rob Paige,e1 rob paige,1490,E1,0.5,1579,0.63,0.63,0.5,1
 2,2026-01-23,Robert Wallace,Thomas Phillips,e1 thomas phillips,1475,E1,1,1590,1.28,0.65,1.5,1
 3,2026-01-24,Robert Wallace,Ian Hayes,d1 ian hayes,1780,D1,0,1582,1.52,0.24,1.5,1
@@ -10251,6 +10384,11 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 19,2026-10-04,Rohan Powell,Archie Jones,e1 archie jones,1805,E1,1,1582,6.7700000000000005,0.22,6.5,1
 20,2026-10-04,Rohan Powell,Andrew Di-Vetta,e1 andrew di-vetta,1835,E1,0,1576,6.970000000000001,0.2,6.5,2
 16,2026-10-06,Rohan Powell,David Rovaretti,e1 david rovaretti,1747,E1,1,1544,6.02,0.29000000000000004,4.5,1
+21,2026-11-03,Rohan Powell,Reuben Hilliar,e1 reuben hilliar,1669,E1,0,1564,7.359999999999999,0.39,6.5,1
+24,2026-11-20,Rohan Powell,John Ward,w1 john ward,1382,W1,1,1583,9.729999999999999,0.77,9.5,1
+25,2026-11-21,Rohan Powell,Samuel Lee,w1 samuel lee,1764,W1,0.5,1590,10,0.27,10,1
+26,2026-11-22,Rohan Powell,Pugalnanthy Amirthalingam,w1 pugalnanthy amirthalingam,1686,W1,1,1609,10.370000000000001,0.37,11,1
+27,2026-11-22,Rohan Powell,Vlad Pintea,w1 vlad pintea,1693,W1,0,1599,10.729999999999999,0.36,11,2
 1,2026-02-24,Ron Wade,Joe Morton,d1 joe morton,1734,D1,0,1639,0.38,0.38,0,1
 2,2026-03-04,Ron Wade,Geoffrey Broad,d1 geoffrey broad,1428,D1,1,1645,1.16,0.78,1,1
 3,2026-04-29,Ron Wade,Paul Stonhold,d1 paul stonhold,1500,D1,1,1654,1.86,0.7,2,1
@@ -10365,6 +10503,10 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 12,2026-10-12,Roy Thomas,Ivan De La Cruz,e1 ivan de la cruz,2133,E1,0,1995,6.3,0.33999999999999997,5,1
 18,2026-11-09,Roy Thomas,Ioan Rees,e1 ioan rees,2352,E1,0,1979,10.07,0.13,8,1
 19,2026-11-11,Roy Thomas,Nick Van Noorden,e1 nick van noorden,2007,E1,0,1969,10.59,0.52,8,1
+21,2026-11-21,Roy Thomas,Tim Kett,e1 tim kett,2210,E1,0,1950,11.55,0.25,8,1
+22,2026-11-21,Roy Thomas,Carl Halpin,w1 carl halpin,1634,W1,1,1952,12.450000000000001,0.9,9,2
+23,2026-11-22,Roy Thomas,Moss McCarthy,w1 moss mccarthy,2053,W1,1,1963,12.9,0.45,10,1
+24,2026-11-22,Roy Thomas,Donovan Sipho,w1 donovan sipho,1802,W1,1,1967,13.68,0.7799999999999999,11,2
 20,2026-11-24,Roy Thomas,John McGregor,e1 john mcgregor,1867,E1,0,1955,11.3,0.71,8,1
 1,2026-01-09,Rudy van Kemenade,Mike Surtees,NA,2147,ENG,0,1943,0.24,0.24,0,1
 2,2026-01-10,Rudy van Kemenade,Simon Layhe,NA,1936,ENG,1,1953,0.76,0.52,1,1
@@ -10648,6 +10790,11 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 30,2026-11-10,Sam Jukes,Adam Dalton,w1 adam dalton,2093,W1,0,2049,17.22,0.43000000000000005,17.5,1
 31,2026-11-11,Sam Jukes,Lachlan Tyrrell,e1 lachlan tyrrell,2022,E1,1,2058,17.75,0.53,18.5,1
 32,2026-11-18,Sam Jukes,Tom Brown,e1 tom brown,2107,E1,1,2070,18.16,0.41000000000000003,19.5,1
+34,2026-11-20,Sam Jukes,Carl Halpin,w1 carl halpin,1634,W1,0.5,2071,19.59,0.9,21,1
+35,2026-11-21,Sam Jukes,Chris White,e1 chris white,1699,E1,1,2074,20.47,0.88,22,1
+36,2026-11-21,Sam Jukes,Ifan Rathbone-Jones,n1 ifan rathbone-jones,2257,N1,1,2089,20.7,0.23,23,2
+37,2026-11-22,Sam Jukes,Joe Fathallah,e1 joe fathallah,2027,E1,0.5,2089,21.22,0.52,23.5,1
+38,2026-11-22,Sam Jukes,Adam Woodruff,d1 adam woodruff,1987,D1,1,2097,21.8,0.58,24.5,2
 33,2026-11-23,Sam Jukes,Jonathan Gilbert,g1 jonathan gilbert,2023,G1,1,2079,18.69,0.53,20.5,1
 1,2026-03-23,Sam Rawlinson,Mark Rummery,d1 mark rummery,1546,D1,0,1487,0.43,0.43,0,1
 1,2026-07-13,Sam Rawlinson,Wayne Edwards,d1 wayne edwards,1395,D1,1,1498,0.63,0.63,1,1
@@ -10782,14 +10929,14 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 12,2026-10-26,Sami Hoosein,Peter Watkins,e1 peter watkins,1426,E1,1,1525,5.970000000000001,0.6,7,1
 13,2026-11-24,Sami Hoosein,William O'Connor-Gunston,e1 william o'connor-gunston,1310,E1,1,1532,6.71,0.74,8,1
 1,2026-02-25,Samson Muputa,John Newcombe,g1 john newcombe,1623,G1,0,1340,0.17,0.17,0,1
-1,2026-11-04,Samuel Lee,Paul Bevan,w1 paul bevan,1474,W1,1,1514,0.54,0.54,1,1
-2,2026-11-18,Samuel Lee,Jack Mason,w1 jack mason,1476,W1,1,1528,1.07,0.53,2,1
-3,2026-11-20,Samuel Lee,Chris Peters,e1 chris peters,1700,E1,0.5,1536,1.31,0.24000000000000002,2.5,1
-4,2026-11-21,Samuel Lee,Glyn Hill,w1 glyn hill,1574,W1,1,1554,1.71,0.4,3.5,1
-5,2026-11-21,Samuel Lee,Rohan Powell,e1 rohan powell,1590,E1,0.5,1558,2.08,0.37,4,2
-6,2026-11-22,Samuel Lee,Tony Goodchild,w1 tony goodchild,1537,W1,1,1574,2.53,0.45,5,1
-7,2026-11-22,Samuel Lee,Robert Bradley,w1 robert bradley,1606,W1,1,1594,2.88,0.35,6,2
-8,2026-11-24,Samuel Lee,Glyn Hill,w1 glyn hill,1574,W1,0,1582,3.2800000000000002,0.4,6,1
+1,2026-11-04,Samuel Lee,Paul Bevan,w1 paul bevan,1474,W1,1,1769,0.8400000000000001,0.8400000000000001,1,1
+2,2026-11-18,Samuel Lee,Jack Mason,w1 jack mason,1476,W1,1,1774,1.6800000000000002,0.8400000000000001,2,1
+3,2026-11-20,Samuel Lee,Chris Peters,e1 chris peters,1700,E1,0.5,1771,2.27,0.59,2.5,1
+4,2026-11-21,Samuel Lee,Glyn Hill,w1 glyn hill,1574,W1,1,1778,3.02,0.75,3.5,1
+5,2026-11-21,Samuel Lee,Rohan Powell,e1 rohan powell,1590,E1,0.5,1771,3.75,0.73,4,2
+6,2026-11-22,Samuel Lee,Tony Goodchild,w1 tony goodchild,1537,W1,1,1778,4.54,0.7899999999999999,5,1
+7,2026-11-22,Samuel Lee,Robert Bradley,w1 robert bradley,1606,W1,1,1786,5.25,0.71,6,2
+8,2026-11-24,Samuel Lee,Glyn Hill,w1 glyn hill,1574,W1,0,1764,6,0.75,6,1
 1,2026-01-23,Samuele Scarpignato,Bob Wiltshire,g1 bob wiltshire,1545,G1,0,1705,0.74,0.74,0,1
 2,2026-01-24,Samuele Scarpignato,David Belochkin,e1 david belochkin,1561,E1,0.5,1698,1.46,0.72,0.5,1
 3,2026-01-24,Samuele Scarpignato,Mike Stannard,g1 mike stannard,1479,G1,1,1704,2.27,0.81,1.5,2
@@ -10899,12 +11046,12 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 1,2026-07-02,Sebastian Kummer,Tyler Powell,d1 tyler powell,1310,D1,1,1364,0.56,0.56,1,1
 2,2026-11-17,Sebastian Kummer,Michelle Buist,d1 michelle buist,1313,D1,1,1378,1.11,0.55,2,1
 1,2026-11-02,Sebastian Van Leest,Howard Houlston,d1 howard houlston,1400,D1,1,1656,0.81,0.81,1,1
-1,2026-11-18,Serdar Gurdas,Paul Thomas,w1 paul thomas,1427,W1,0,1386,0.46,0.46,0,1
-2,2026-11-21,Serdar Gurdas,Bob Wiltshire,g1 bob wiltshire,1552,G1,0,1377,0.75,0.29000000000000004,0,1
-3,2026-11-21,Serdar Gurdas,Raju Md Rahim Uddin,NA,1,Pending,1,1377,1.75,1,1,2
-4,2026-11-22,Serdar Gurdas,Anievv Pirashanth,e1 anievv pirashanth,1495,E1,0.5,1381,2.12,0.37,1.5,1
-5,2026-11-22,Serdar Gurdas,Robert Narayan-Taylor,d1 robert narayan-taylor,1575,D1,0.5,1388,2.3899999999999997,0.27,2,2
-6,2026-11-24,Serdar Gurdas,Claire Gorman,w1 claire gorman,1442,W1,1,1405,2.8299999999999996,0.44,3,1
+1,2026-11-18,Serdar Gurdas,Paul Thomas,w1 paul thomas,1427,W1,0,1451,0.56,0.56,0,1
+2,2026-11-21,Serdar Gurdas,Bob Wiltshire,g1 bob wiltshire,1552,G1,0,1440,0.9400000000000001,0.38,0,1
+3,2026-11-21,Serdar Gurdas,Raju Md Rahim Uddin,NA,1310,Est,1,1448,1.6500000000000001,0.71,1,2
+4,2026-11-22,Serdar Gurdas,Anievv Pirashanth,e1 anievv pirashanth,1495,E1,0.5,1450,2.11,0.46,1.5,1
+5,2026-11-22,Serdar Gurdas,Robert Narayan-Taylor,d1 robert narayan-taylor,1575,D1,0.5,1454,2.46,0.35,2,2
+6,2026-11-24,Serdar Gurdas,Claire Gorman,w1 claire gorman,1442,W1,1,1468,3,0.54,3,1
 1,2026-06-02,Sergey Popov,Toby Reckless,e1 toby reckless,1523,E1,0,1390,0.33,0.33,0,1
 2,2026-06-16,Sergey Popov,Saksham Chawla,e1 saksham chawla,1310,E1,0,1371,0.96,0.63,0,1
 3,2026-06-23,Sergey Popov,Danni Ramayead,e1 danni ramayead,1310,E1,0.5,1367,1.59,0.63,0.5,1
@@ -11076,7 +11223,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 3,2026-10-07,Spencer Ripley,Advik Ram,w1 advik ram,1406,W1,1,1422,1.43,0.54,1,1
 4,2026-10-14,Spencer Ripley,Paul Thomas,w1 paul thomas,1427,W1,0.5,1422,1.94,0.51,1.5,1
 5,2026-10-22,Spencer Ripley,Jack Mason,w1 jack mason,1476,W1,0,1409,2.38,0.44,1.5,1
-6,2026-10-27,Spencer Ripley,Donovan Sipho,w1 donovan sipho,1802,W1,0,1405,2.4899999999999998,0.11,1.5,1
+6,2026-10-27,Spencer Ripley,Donovan Sipho,w1 donovan sipho,1802,W1,0,1405,2.49,0.11,1.5,1
 7,2026-11-04,Spencer Ripley,Ralph Cook,w1 ralph cook,1610,W1,0,1397,2.7600000000000002,0.27,1.5,1
 8,2026-11-10,Spencer Ripley,John Davies,w1 john davies,1460,W1,0,1383,3.22,0.46,1.5,1
 9,2026-11-11,Spencer Ripley,Wiliam Francis,w1 wiliam francis,1513,W1,0,1372,3.61,0.39,1.5,1
@@ -11104,7 +11251,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 1,2026-09-07,Stefan Le Roy,Mike Gale,e1 mike gale,1808,E1,0.5,1782,0.46,0.46,0.5,1
 2,2026-09-14,Stefan Le Roy,John Watts,e1 john watts,1778,E1,0,1767,0.96,0.5,0.5,1
 3,2026-09-30,Stefan Le Roy,Hamid Farani Sani,e1 hamid farani sani,1787,E1,0.5,1767,1.45,0.49,1,1
-4,2026-10-28,Stefan Le Roy,Matthew Davies,e1 matthew davies,1978,E1,0,1760,1.6900000000000002,0.24000000000000002,1,1
+4,2026-10-28,Stefan Le Roy,Matthew Davies,e1 matthew davies,1978,E1,0,1760,1.6900000000000002,0.24,1,1
 5,2026-11-09,Stefan Le Roy,David Vaughan,g1 david vaughan,1953,G1,0,1752,1.96,0.27,1,1
 6,2026-11-16,Stefan Le Roy,Ahmed Jamil,e1 ahmed jamil,1310,E1,1,1755,2.86,0.9,2,1
 1,2026-09-08,Steffan Mon,Chris Peters,e1 chris peters,1700,E1,0.5,1694,0.49,0.49,0.5,1
@@ -11202,6 +11349,15 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 18,2026-10-07,Steve Horrell,Richard Miles,g1 richard miles,1964,G1,1,1809,7.52,0.2,10.5,1
 19,2026-11-01,Steve Horrell,Huw Jones,w1 huw jones,1767,W1,1,1826,7.95,0.43000000000000005,11.5,1
 20,2026-11-04,Steve Horrell,Liam Powell-Jones,g1 liam powell-jones,1918,G1,0,1819,8.19,0.24000000000000002,11.5,1
+23,2026-11-10,Steve Horrell,Paul Seymor,NA,1681,ENG,0.5,1823,9.55,0.55,13,1
+24,2026-11-10,Steve Horrell,Matthew Brown,NA,2048,ENG,0,1819,9.68,0.13,13,2
+25,2026-11-11,Steve Horrell,Mark D Moorman,NA,1575,FIDE,0,1798,10.38,0.7,13,1
+26,2026-11-11,Steve Horrell,Glyn Hill,w1 glyn hill,1574,W1,0,1777,11.08,0.7,13,2
+27,2026-11-12,Steve Horrell,Brandan Read,NA,1733,ENG,0,1763,11.56,0.48000000000000004,13,1
+28,2026-11-12,Steve Horrell,John Moore,NA,1671,ENG,0.5,1760,12.129999999999999,0.5700000000000001,13.5,2
+29,2026-11-13,Steve Horrell,David Lightfoot,NA,1572,ENG,0,1739,12.83,0.7,13.5,1
+21,2026-11-18,Steve Horrell,Peter Kirby,g1 peter kirby,1957,G1,0,1813,8.39,0.2,11.5,1
+22,2026-11-25,Steve Horrell,Andrew Balfe,g1 andrew balfe,1640,G1,1,1824,9,0.61,12.5,1
 1,2026-01-19,Steve Jones,David Robinson,e1 david robinson,1927,E1,1,1814,0.33,0.33,1,1
 2,2026-01-26,Steve Jones,Erion Pici,e1 erion pici,1565,E1,1,1819,1.13,0.8,2,1
 3,2026-02-10,Steve Jones,Jonathan James,e1 jonathan james,2052,E1,0,1815,1.32,0.19,2,1
@@ -11433,9 +11589,16 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 33,2026-10-25,Steve Williams (Cwm),Haeysam Qaiser,NA,1738,ENG,0,1750,22.73,0.6599999999999999,17.5,1
 34,2026-10-25,Steve Williams (Cwm),Simon Dixon,NA,1712,ENG,0,1736,23.42,0.69,17.5,2
 35,2026-10-31,Steve Williams (Cwm),Yang Tan,NA,1583,ENG,0.5,1729,24.25,0.8300000000000001,18,1
-36,2026-10-31,Steve Williams (Cwm),Anish Bijibila,NA,1446,ENG,0.5,1721,25.15,0.9,18.5,2
+36,2026-10-31,Steve Williams (Cwm),Anish Bijibila,NA,1446,ENG,0.5,1721,25.150000000000002,0.9,18.5,2
 37,2026-11-01,Steve Williams (Cwm),Yuqi Liu,NA,1530,ENG,1,1724,26.02,0.8700000000000001,19.5,1
 38,2026-11-01,Steve Williams (Cwm),Kiyana Kamali,NA,1498,ENG,1,1726,26.91,0.89,20.5,2
+39,2026-11-03,Steve Williams (Cwm),David Llewellyn,g1 david llewellyn,1946,G1,0,1719,27.279999999999998,0.37,20.5,1
+45,2026-11-18,Steve Williams (Cwm),Richard Batey,g1 richard batey,1881,G1,0,1717,31.36,0.46,24.5,1
+46,2026-11-20,Steve Williams (Cwm),Douglas Cooley,NA,1640,ENG,1,1722,32.13,0.77,25.5,1
+47,2026-11-21,Steve Williams (Cwm),Thomas S Bond,NA,1664,ENG,1,1727,32.879999999999995,0.75,26.5,1
+48,2026-11-21,Steve Williams (Cwm),Grant Daly,NA,1675,ENG,0.5,1722,33.620000000000005,0.74,27,2
+49,2026-11-22,Steve Williams (Cwm),Gerard T'Hart,NA,1674,ENG,1,1727,34.36,0.74,28,1
+50,2026-11-22,Steve Williams (Cwm),Frederik Hesse,NA,1559,ENG,1,1730,35.21,0.8500000000000001,29,2
 1,2026-09-18,Stewart Ayers,Steve Davies,w1 steve davies,1310,W1,1,1565,0.81,0.81,1,1
 2,2026-09-23,Stewart Ayers,Dafydd Davies,w1 dafydd davies,1310,W1,1,1571,1.62,0.81,2,1
 3,2026-09-30,Stewart Ayers,Jack Mason,w1 jack mason,1476,W1,1,1582,2.24,0.62,3,1
@@ -11443,8 +11606,8 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 5,2026-10-09,Stewart Ayers,Advik Samiaiya,w1 advik samiaiya,1485,W1,0,1570,3.65,0.6,4,1
 6,2026-10-14,Stewart Ayers,Guto Llywelyn,w1 guto llywelyn,1593,W1,0,1556,4.1,0.45,4,1
 7,2026-10-20,Stewart Ayers,Peter Ellis,w1 peter ellis,1490,W1,1,1568,4.7,0.6,5,1
-8,2026-11-05,Stewart Ayers,Leon Vincent,w1 leon vincent,1589,W1,0,1554,5.159999999999999,0.46,5,1
-9,2026-11-17,Stewart Ayers,Nma-Elietta Abdul-Obitayo,w1 nma-elietta abdul-obitayo,1310,W1,1,1560,5.970000000000001,0.81,6,1
+8,2026-11-05,Stewart Ayers,Leon Vincent,w1 leon vincent,1589,W1,0,1567,4.74,0.46,5,1
+9,2026-11-17,Stewart Ayers,Nma-Elietta Abdul-Obitayo,w1 nma-elietta abdul-obitayo,1310,W1,1,1573,5.55,0.81,6,1
 1,2026-01-13,Stuart Enoch,Dean Evans,e1 dean evans,1335,E1,0.5,1504,0.73,0.73,0.5,1
 2,2026-01-14,Stuart Enoch,Samarth Chawla,e1 samarth chawla,1440,E1,0.5,1501,1.33,0.6,1,1
 3,2026-02-11,Stuart Enoch,Colman Lee,e1 colman lee,1400,E1,1,1511,1.98,0.65,2,1
@@ -11545,6 +11708,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 7,2026-10-22,Stuart Thomas,Oscar Purcell,w1 oscar purcell,1310,W1,0,1355,3.5,0.5,5,1
 8,2026-10-28,Stuart Thomas,David Stacey,w1 david stacey,1310,W1,1,1370,4,0.5,6,1
 9,2026-10-30,Stuart Thomas,Cory Workman,w1 cory workman,1352,W1,0,1357,4.44,0.44,6,1
+10,2026-11-24,Stuart Thomas,Liam Richards,w1 liam richards,1310,W1,0,1342,4.94,0.5,6,1
 1,2026-01-07,Stuart Warner,Sam Rummery,d1 sam rummery,1666,D1,1,1911,0.8,0.8,1,1
 2,2026-01-28,Stuart Warner,Mark Rummery,d1 mark rummery,1546,D1,1,1913,1.69,0.89,2,1
 3,2026-03-02,Stuart Warner,Howard Williams,d1 howard williams,2322,D1,0,1911,1.79,0.1,2,1
@@ -11689,7 +11853,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 3,2026-02-17,Szolt Deak,Dave Hulme,NA,1624,ENG,0,1400,0.59,0.2,1,1
 4,2026-02-24,Szolt Deak,Jules Treadway,n1 jules treadway,1439,N1,0,1387,1.02,0.43,1,1
 5,2026-05-20,Szolt Deak,James Will,n1 james will,1523,N1,0,1378,1.33,0.31,1,1
-1,2026-10-28,Taeyab Khunnam,Riley Fitzpatrick,w1 riley fitzpatrick,1369,W1,0,1298,0.42000000000000004,0.42000000000000004,0,1
+1,2026-10-28,Taeyab Khunnam,Riley Fitzpatrick,w1 riley fitzpatrick,1369,W1,0,1298,0.42,0.42,0,1
 1,2026-10-19,Tali Eastwood,Osian Holgate,e1 osian holgate,1357,E1,0.5,1350,0.49,0.49,0.5,1
 1,2026-10-28,Tallha Khunnam,Matteo Bonifacio,w1 matteo bonifacio,1310,W1,0,1295,0.5,0.5,0,1
 1,2026-01-06,Tanmay Madhusudhan,Robert G Clark,n1 robert g clark,1983,N1,0,1778,0.24,0.24,0,1
@@ -11761,6 +11925,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 5,2026-08-23,Theo Edwards,Sami Hoosein,e1 sami hoosein,1494,E1,0,1404,1.92,0.37,2,2
 6,2026-09-15,Theo Edwards,Stuart Imm,g1 stuart imm,1501,G1,0,1394,2.28,0.36,2,1
 7,2026-10-20,Theo Edwards,Mark Emblem,g1 mark emblem,1488,G1,0.5,1397,2.66,0.38,2.5,1
+8,2026-11-24,Theo Edwards,Bob Stanworth,g1 bob stanworth,1556,G1,0,1388,2.9499999999999997,0.29000000000000004,2.5,1
 1,2026-10-14,Thomas Fletcher,Noah Pynn,g1 noah pynn,1318,G1,0.5,1310,0.49,0.49,0.5,1
 2,2026-10-28,Thomas Fletcher,Lyn Holland,g1 lyn holland,1472,G1,0,1302,0.77,0.28,0.5,1
 3,2026-11-09,Thomas Fletcher,George Siddall,g1 george siddall,1350,G1,0,1289,1.21,0.44,0.5,1
@@ -11916,7 +12081,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 34,2026-10-14,Tim Kett,Samarth Chawla,e1 samarth chawla,1630,E1,1,2210,24.99,0.9,25,2
 35,2026-10-20,Tim Kett,Michael Binks,e1 michael binks,1901,E1,0.5,2206,25.85,0.8600000000000001,25.5,1
 36,2026-10-21,Tim Kett,Wutong Chen,e1 wutong chen,2000,E1,1,2209,26.62,0.77,26.5,1
-40,2026-10-27,Tim Kett,Lachlan Tyrrell,e1 lachlan tyrrell,2022,E1,0,2197,29.779999999999998,0.75,28.5,1
+40,2026-10-27,Tim Kett,Lachlan Tyrrell,e1 lachlan tyrrell,2022,E1,0,2197,29.78,0.75,28.5,1
 41,2026-10-28,Tim Kett,George Turner,e1 george turner,1929,E1,0.5,2194,30.610000000000003,0.8300000000000001,29,1
 42,2026-11-03,Tim Kett,Lachlan Tyrrell,e1 lachlan tyrrell,2022,E1,0.5,2191,31.36,0.75,29.5,1
 43,2026-11-04,Tim Kett,Alex Bullen,e1 alex bullen,2205,E1,1,2196,31.87,0.51,30.5,1
@@ -11931,6 +12096,10 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 55,2026-11-15,Tim Kett,Nurlykhan Kudaibergen,NA,2236,ENG,0.5,2209,39.55,0.46,39.5,1
 56,2026-11-15,Tim Kett,Andrew Di-Vetta,e1 andrew di-vetta,1835,E1,1,2210,40.449999999999996,0.9,40.5,2
 44,2026-11-18,Tim Kett,Alex Bullen,e1 alex bullen,2205,E1,1,2201,32.379999999999995,0.51,31.5,1
+57,2026-11-21,Tim Kett,Roy Thomas,e1 roy thomas,2021,E1,1,2213,41.2,0.75,41.5,1
+58,2026-11-21,Tim Kett,Andrew Di-Vetta,e1 andrew di-vetta,1835,E1,1,2214,42.1,0.9,42.5,2
+59,2026-11-22,Tim Kett,Adam Dalton,w1 adam dalton,2093,W1,1,2217,42.760000000000005,0.6599999999999999,43.5,1
+60,2026-11-22,Tim Kett,Sven Zeidler,n1 sven zeidler,2236,N1,0.5,2218,43.220000000000006,0.46,44,2
 45,2026-11-24,Tim Kett,Daniel Wilmot,e1 daniel wilmot,2039,E1,1,2204,33.11,0.73,32.5,1
 46,2026-11-25,Tim Kett,Lachlan Tyrrell,e1 lachlan tyrrell,2022,E1,0.5,2201,33.86,0.75,33,1
 1,2026-03-02,Tim Warner,Toby Nash,d1 toby nash,1647,D1,0,1306,0.13,0.13,0,1
@@ -12168,7 +12337,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 2,2026-09-29,Tomi Ogden,Antonio Stoyle,w1 antonio stoyle,1310,W1,1,1340,1,0.5,2,1
 3,2026-10-09,Tomi Ogden,Pugalnanthy Amirthalingam,w1 pugalnanthy amirthalingam,1310,W1,0,1325,1.5,0.5,2,1
 4,2026-10-20,Tomi Ogden,Riley Fitzpatrick,w1 riley fitzpatrick,1369,W1,0,1313,1.92,0.42,2,1
-5,2026-11-17,Tomi Ogden,Felix Grove,w1 felix grove,1310,W1,1,1328,2.42,0.5,3,1
+5,2026-11-17,Tomi Ogden,Felix Grove,w1 felix grove,1310,W1,1,1339,2.02,0.5,3,1
 1,2026-06-29,Tommy Cheverette,Rhys Warrell,d1 rhys warrell,1450,D1,1,1417,0.43,0.43,1,1
 1,2026-01-05,Tomos Ilett,Gwawr Evans,e1 gwawr evans,1310,E1,1,1522,0.76,0.76,1,1
 2,2026-01-19,Tomos Ilett,Daniel Katchi,e1 daniel katchi,1310,E1,1,1529,1.52,0.76,2,1
@@ -12199,14 +12368,14 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 3,2026-10-07,Tony Goodchild,Matthew Billington,w1 matthew billington,1922,W1,0,1520,0.5700000000000001,0.1,0,1
 4,2026-10-16,Tony Goodchild,Joseph Lake,w1 joseph lake,1479,W1,0.5,1518,1.15,0.58,0.5,1
 5,2026-10-21,Tony Goodchild,Chris Daniel,w1 chris daniel,1751,W1,0.5,1526,1.38,0.23,1,1
-6,2026-10-28,Tony Goodchild,Darson Beeston,w1 darson beeston,1715,W1,0,1518,1.6400000000000001,0.26,1,1
+6,2026-10-28,Tony Goodchild,Darson Beeston,w1 darson beeston,1715,W1,0,1518,1.64,0.26,1,1
 7,2026-11-11,Tony Goodchild,Duncan Williams,w1 duncan williams,1895,W1,0,1514,1.75,0.11,1,1
 8,2026-11-18,Tony Goodchild,Andrew Powell,w1 andrew powell,1579,W1,0.5,1516,2.19,0.44,1.5,1
 9,2026-11-20,Tony Goodchild,Alex Stephens,g1 alex stephens,1310,G1,0,1493,2.98,0.7899999999999999,1.5,1
 10,2026-11-21,Tony Goodchild,Paul Thomas,w1 paul thomas,1427,W1,1,1503,3.63,0.65,2.5,1
 11,2026-11-21,Tony Goodchild,John Giannini,w1 john giannini,1310,W1,1,1509,4.42,0.7899999999999999,3.5,2
-12,2026-11-22,Tony Goodchild,Samuel Lee,w1 samuel lee,1500,W1,0,1493,4.970000000000001,0.55,3.5,1
-13,2026-11-22,Tony Goodchild,Pugalnanthy Amirthalingam,w1 pugalnanthy amirthalingam,1310,W1,1,1499,5.76,0.7899999999999999,4.5,2
+12,2026-11-22,Tony Goodchild,Samuel Lee,w1 samuel lee,1764,W1,0,1503,4.63,0.21000000000000002,3.5,1
+13,2026-11-22,Tony Goodchild,Pugalnanthy Amirthalingam,w1 pugalnanthy amirthalingam,1686,W1,1,1524,4.930000000000001,0.3,4.5,2
 1,2026-10-20,Tony Pickwick,Andrew Powell,w1 andrew powell,1579,W1,0,1440,0.32,0.32,0,1
 2,2026-11-10,Tony Pickwick,Robert Bradley,w1 robert bradley,1606,W1,1,1462,0.61,0.29000000000000004,1,1
 3,2026-11-17,Tony Pickwick,Guto Llywelyn,w1 guto llywelyn,1593,W1,1,1482,0.92,0.31,2,1
@@ -12232,7 +12401,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 3,2026-09-18,Torrigan Chapman,Harri Morgan,w1 harri morgan,1310,W1,0,1268,1.41,0.5,0,1
 4,2026-10-09,Torrigan Chapman,Rhys Evans,w1 rhys evans,1310,W1,0,1253,1.91,0.5,0,1
 5,2026-10-30,Torrigan Chapman,John Ward,w1 john ward,1382,W1,0,1241,2.3099999999999996,0.4,0,1
-6,2026-11-03,Torrigan Chapman,Dafydd Davies,w1 dafydd davies,1310,W1,0,1226,2.8099999999999996,0.5,0,1
+6,2026-11-03,Torrigan Chapman,Dafydd Davies,w1 dafydd davies,1639,W1,0,1237,2.44,0.13,0,1
 1,2026-02-09,Tyler Lewis,Vincent Gardner,e1 vincent gardner,1310,E1,1,1411,0.63,0.63,1,1
 1,2026-07-02,Tyler Powell,Sebastian Kummer,d1 sebastian kummer,1351,D1,0,1297,0.44,0.44,0,1
 1,2026-11-04,Uditha Pereraq,Reuben Hilliar,e1 reuben hilliar,1669,E1,0,1443,0.22,0.22,0,1
@@ -12324,6 +12493,10 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 3,2026-11-21,Vlad Pintea,Robert Bradley,w1 robert bradley,1606,W1,1,1720,2.1,0.62,3,2
 4,2026-11-22,Vlad Pintea,Bob Hurn,e1 bob hurn,1637,E1,0.5,1718,2.68,0.58,3.5,1
 5,2026-11-22,Vlad Pintea,Rohan Powell,e1 rohan powell,1590,E1,1,1728,3.32,0.64,4.5,2
+1,2026-11-20,Wahid Ahmed,Kevin Heady,d1 kevin heady,1720,D1,0,1581,0.32,0.32,0,1
+2,2026-11-21,Wahid Ahmed,Ewan Ferguson,d1 ewan ferguson,1839,D1,0,1576,0.51,0.19,0,1
+3,2026-11-22,Wahid Ahmed,Martin C Jones,d1 martin c jones,1885,D1,0.5,1586,0.6699999999999999,0.16,0.5,1
+4,2026-11-22,Wahid Ahmed,Darson Beeston,w1 darson beeston,1715,W1,0.5,1591,1,0.32999999999999996,1,2
 1,2026-03-18,Wayne Edwards,Sam Rummery,d1 sam rummery,1666,D1,0,1395,0.18,0.18,0,1
 1,2026-07-13,Wayne Edwards,Sam Rawlinson,d1 sam rawlinson,1487,D1,0,1384,0.37,0.37,0,1
 2,2026-09-21,Wayne Edwards,Greg Musto,d1 greg musto,1389,D1,0.5,1384,0.88,0.51,0.5,1
@@ -12357,7 +12530,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 1,2026-07-07,Wilfrid Tang,Charlie Duffin,e1 charlie duffin,1326,E1,0,1349,0.56,0.56,0,1
 2,2026-07-14,Wilfrid Tang,Clara Deng,e1 clara deng,1470,E1,1,1369,0.91,0.35,1,1
 3,2026-10-06,Wilfrid Tang,Sam White,e1 sam white,1571,E1,1,1392,1.15,0.24,2,1
-4,2026-10-27,Wilfrid Tang,Tim Whitchurch,e1 tim whitchurch,1591,E1,0,1385,1.36,0.21000000000000002,2,1
+4,2026-10-27,Wilfrid Tang,Tim Whitchurch,e1 tim whitchurch,1591,E1,0,1385,1.36,0.21,2,1
 1,2026-01-06,Wiliam Francis,Steffani Dimitrova,w1 steffani dimitrova,1497,W1,1,1449,0.41,0.41,1,1
 2,2026-01-13,Wiliam Francis,Robert Bradley,w1 robert bradley,1580,W1,0,1440,0.71,0.3,1,1
 3,2026-03-04,Wiliam Francis,Tony Goodchild,w1 tony goodchild,1522,W1,1,1459,1.08,0.37,2,1
@@ -12456,7 +12629,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 10,2026-10-18,Wutong Chen,Lahende K Ndhlovu,NA,2292,ENG,0,2005,5.2700000000000005,0.16,5.5,1
 11,2026-10-18,Wutong Chen,Senith Gunarathne,NA,2067,ENG,1,2017,5.67,0.4,6.5,2
 6,2026-10-21,Wutong Chen,Tim Kett,e1 tim kett,2210,E1,0,2020,3.48,0.23,4.5,1
-7,2026-10-28,Wutong Chen,Jonathan Gilbert,g1 jonathan gilbert,2023,G1,0,2011,3.9499999999999997,0.47000000000000003,4.5,1
+7,2026-10-28,Wutong Chen,Jonathan Gilbert,g1 jonathan gilbert,2023,G1,0,2011,3.95,0.47,4.5,1
 13,2026-11-01,Wutong Chen,Lef Zografos,e1 lef zografos,1820,E1,1,2026,7.23,0.74,8.5,1
 12,2026-11-04,Wutong Chen,Mark Jones,e1 mark jones,1742,E1,1,2020,6.49,0.8200000000000001,7.5,1
 14,2026-11-11,Wutong Chen,Archie Jones,e1 archie jones,1805,E1,1,2030,7.98,0.75,9.5,1
@@ -12481,7 +12654,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 4,2026-07-29,Yimo Liu,Ankita Belur,NA,1732,ENG,0,1440,1.08,0.18,0,2
 5,2026-07-29,Yimo Liu,Coral Cresswell,NA,1500,Est,1,1456,1.54,0.46,1,1
 6,2026-07-30,Yimo Liu,Siyao Ou,NA,1597,ENG,0,1446,1.87,0.32999999999999996,1,1
-7,2026-10-27,Yimo Liu,Chris Peters,e1 chris peters,1700,E1,0,1440,2.08,0.21000000000000002,1,1
+7,2026-10-27,Yimo Liu,Chris Peters,e1 chris peters,1700,E1,0,1440,2.08,0.21,1,1
 8,2026-11-01,Yimo Liu,Andrei Zhuravlev,e1 andrei zhuravlev,1404,E1,0,1422,2.68,0.6,1,1
 11,2026-11-24,Yimo Liu,Richard Larg,e1 richard larg,1557,E1,1,1459,4.45,0.38,4,1
 1,2026-01-28,Yoganand Kumar Kunche,Robert Palser,g1 robert palser,1604,G1,1,2139,0.9,0.9,1,1
@@ -12491,6 +12664,7 @@ GameNo,Date,Player1,Player2,OppKey,OppRating_Display,RatingType,Result,New,Tot,E
 3,2026-08-23,Yoganand Kumar Kunche,Alex Bullen,e1 alex bullen,2205,E1,0,2120,2.08,0.41,1,1
 4,2026-09-09,Yoganand Kumar Kunche,Peter Kirby,g1 peter kirby,1957,G1,0.5,2116,2.82,0.74,1.5,1
 5,2026-09-23,Yoganand Kumar Kunche,Jonathan Gilbert,g1 jonathan gilbert,2023,G1,0,2102,3.48,0.6599999999999999,1.5,1
+6,2026-11-18,Yoganand Kumar Kunche,David Llewellyn,g1 david llewellyn,1946,G1,0.5,2097,4.24,0.76,2,1
 1,2026-03-08,Yoganjali Kunche,Charlie Duffin,e1 charlie duffin,1310,E1,0,1295,0.5,0.5,0,1
 2,2026-03-08,Yoganjali Kunche,Dimitri Zografos,e1 dimitri zografos,1310,E1,0,1280,1,0.5,0,2
 3,2026-03-08,Yoganjali Kunche,Ahmed Jamil,e1 ahmed jamil,1310,E1,0,1265,1.5,0.5,0,3
